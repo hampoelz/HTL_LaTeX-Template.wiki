@@ -1,4 +1,4 @@
-# General
+# Allgemein
 
 ➡ Vorkonfiguriertes LaTeX-Dokument
 
