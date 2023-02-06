@@ -28,6 +28,29 @@ Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-
 
 ## Manuelle Einrichtung (Windows)
 
+**Erforderliche Software**:
+
+- [git](https://gitforwindows.org/)
+- [vs-code](https://code.visualstudio.com/)
+- [perl](https://www.perl.org/) _(zum Beispiel [strawberry-perl](https://strawberryperl.com/))_
+- eine TeX-Distribution _(zum Beispiel [miktex](https://miktex.org/) oder [texlive](https://www.tug.org/texlive/))_
+- [latexmk](https://ctan.org/pkg/latexmk/)
+- [luatex](https://ctan.org/pkg/luatex)
+
+Nachdem Sie alles installiert haben, erstellen Sie Ihr Dokument mit dieser Vorlage:
+
+1. Als Erstes müssen Sie einen neuen Ordner erstellen, in den das Dokument gespeichert werden soll
+2. Initialisieren Sie ein neues Git-Repository in diesem Ordner mit dem Befehl `git init`
+3. Führen Sie den folgenden Befehl aus:
+
+```ps
+curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/update.bat -o ..\update.bat && ..\update.bat && del ..\update.bat
+```
+
+Öffnen Sie den Ordner mit VS Code und Sie können mit dem Schreiben loslegen.
+
+Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage.
+
 # Linux
 
 ## Manuelle Einrichtung (Linux)
