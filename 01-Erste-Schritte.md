@@ -24,7 +24,7 @@ cmd /c curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/mai
 >
 > Um das Dokument umzubenennen, ersetzen Sie `LaTeXDocument` in dem Befehl durch den gewünschten Namen.
 
-Im Abschnitt [Verwendung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Verwendung) erfahren Sie mehr über die Verwendung dieser Vorlage.
+Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage.
 
 ## Manuelle Einrichtung (Windows)
 
