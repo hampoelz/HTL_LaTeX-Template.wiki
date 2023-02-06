@@ -54,3 +54,58 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 # Linux
 
 ## Manuelle Einrichtung (Linux)
+
+**Erforderliche Software**:
+
+- [git](https://git-scm.com/)
+- [vs-code](https://code.visualstudio.com/)
+- [perl](https://www.perl.org/)
+- [texlive-full](https://www.tug.org/texlive/)
+- [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
+
+Wenn Sie eine Debian-basierte Distribution verwenden, verwenden Sie diese Befehle, um alles zu installieren:
+
+> ⚠️ Warnung
+>
+> Das Paket `texlive-full` benötigt ca. 6GB an Speicherplatz. Sie können ca. 3GB einsparen, wenn Sie texlive ohne Dokumentationen, Sprachpakete und CJK-Pakete installieren. Nachfolgend finden Sie eine entsprechende Anleitung.
+
+```bash
+# git, perl und jq installieren
+sudo apt install git perl jq
+
+# vs-code installieren
+# credits: https://code.visualstudio.com/docs/setup/linux
+sudo apt install wget gpg
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
+sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+rm -f packages.microsoft.gpg
+
+sudo apt install apt-transport-https
+sudo apt update
+sudo apt install code
+
+# texlive-full installieren ...
+sudo apt install texlive-full
+
+# ... oder texlive-full ohne Dokumentationen, Sprachpakete und CJK-Pakete installieren ...
+# credits: https://gist.github.com/shivams/0e62b79aaef345560c11aa1862b7029c
+sudo apt install `sudo apt --assume-no install texlive-full | awk '/The following additional packages will be installed/{f=1;next} /Suggested packages/{f=0} f' | tr ' ' '\n' | grep -vP 'doc$' | grep -vP 'texlive-lang' | grep -vP 'latex-cjk' | tr '\n' ' '`
+
+# ... und installieren Sie die Sprachpakete einzeln. Zum Beispiel:
+sudo apt install texlive-lang-english texlive-lang-european texlive-lang-german
+```
+
+Nachdem alles installiert wurde, können Sie nun Ihr Dokument mit dieser Vorlage einrichten:
+
+1. Erstellen Sie einen Ordner
+2. Initialisieren Sie ein neues Git-Repository in diesem Ordner
+3. Führen Sie den folgenden Befehl aus:
+
+```bash
+curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/update.sh -o ../update.sh && bash ../update.sh && rm ../update.sh
+```
+
+Öffnen Sie den Ordner mit VS Code und Sie können mit dem Schreiben loslegen.
+
+_Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage._
