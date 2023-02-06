@@ -63,7 +63,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
 
-Wenn Sie eine Debian-basierte Distribution verwenden, verwenden Sie diese Befehle, um alles zu installieren:
+Wenn Sie eine Debian-basierte Distribution verwenden, können Sie mit den folgenden Befehlen alles installieren:
 
 > ⚠️ Warnung
 >
