@@ -2,6 +2,29 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 
 **Inhaltsverzeichnis**
 
+* [Projektordnerstruktur](02-Benutzung#projektordnerstruktur)
+* [Erstellen des Dokuments](02-Benutzung#erstellen-des-dokuments)
+* [Dokumentvorschau](02-Benutzung#dokumentvorschau)
+* [Hovering- und Vorschaufunktionen](02-Benutzung#hovering--und-vorschaufunktionen)
+* [Dokumentensprache ändern](02-Benutzung#dokumentensprache-%C3%A4ndern)
+* [Vorkonfigurierte Befehle und Umgebungen](02-Benutzung#vorkonfigurierte-befehle-und-umgebungen)
+  * [Titel mit HTL-Weiz Logo](02-Benutzung#titel-mit-htl-weiz-logo)
+  * [HTL-Weiz Kopfzeile](02-Benutzung#htl-weiz-kopfzeile)
+  * [Benutzerdefinierte Textgröße](02-Benutzung#benutzerdefinierte-textgr%C3%B6%C3%9Fe)
+  * [Zentrierter Titel mit Inhaltsverzeichnis](02-Benutzung#zentrierter-titel-mit-inhaltsverzeichnis)
+  * [Hervorheben von Text](02-Benutzung#hervorheben-von-text)
+  * [Spalten mit benutzerdefinierter Breite ausrichten](02-Benutzung#spalten-mit-benutzerdefinierter-breite-ausrichten)
+  * [Betitelte Umgebung](02-Benutzung#betitelte-umgebung)
+  * [Box mit verbleibender Seitengröße](02-Benutzung#box-mit-verbleibender-seitengr%C3%B6%C3%9Fe)
+  * [Grauer Kasten](02-Benutzung#grauer-kasten)
+* [Vorkonfigurierte Skripte/Tasks](02-Benutzung#vorkonfigurierte-skriptetasks)
+* [Empfohlene und vorkonfigurierte Pakete](02-Benutzung#empfohlene-und-vorkonfigurierte-pakete)
+  * [Literaturverwaltung](02-Benutzung#literaturverwaltung)
+  * [Code mit Syntaxhervorhebung einfügen](02-Benutzung#code-mit-syntaxhervorhebung-einf%C3%BCgen)
+  * [Markdown einfügen](02-Benutzung#markdown-einf%C3%BCgen)
+* [Aktualisieren](02-Benutzung#aktualisieren)
+* [Git Versionsverlauf](02-Benutzung#git-versionsverlauf)
+* [Automatische Veröffentlichung des Dokuments](02-Benutzung#automatische-ver%C3%B6ffentlichung-des-dokuments)
 
 # Projektordnerstruktur
 
