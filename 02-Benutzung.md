@@ -33,3 +33,13 @@ Der Status des aktuellen Builds wird durch eines der folgenden Abzeichen in der 
 - `✗`: Der Build wurde mit einem Fehler beendet
 
 Das aktuelle Build-Protokoll kann im `Ausgabe`-Tab (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) angezeigt werden, indem Sie `Latex Workshop` in der Dropdown-Liste auswählen. Alternativ wird das Protokoll auch in die Datei `out/main.log` geschrieben.
+
+# Dokumentvorschau
+
+Sie können die Vorschau Ihres Dokuments neben der Datei anzeigen, die Sie gerade bearbeiten. Sie können die Vorschau öffnen oder zwischen Ansichten wechseln, indem Sie den Befehl `View LaTeX PDF` aus der Befehlspalette (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) oder aus dem `TeX` Badge (<kbd>strg</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>) aufrufen. Um direkt zu wechseln, können Sie auch den Vorschau-Button in VS Code oder das Tastenkürzel <kbd>strg</kbd>+<kbd>alt</kbd>+<kbd>V</kbd> im Editor verwenden.
+
+Wenn Sie Ihr Dokument in einem separaten Fenster in der Vorschau anzeigen möchten, können Sie dies mit dem Browser tun, indem Sie den Befehl `View LaTeX PDF file in web browser` aufrufen.
+
+Die Vorschau wird automatisch aktualisiert, sobald Sie Ihre `.tex` Datei speichern. (z.B. mit der Tastenkombination <kbd>strg</kbd>+<kbd>S</kbd>) Je nach Größe des Dokuments kann es einige Zeit dauern, bis Ihre Änderungen sichtbar werden, da das Dokument zunächst im Hintergrund kompiliert wird.
+
+Im Vorschau-Viewer unterstützte Tastenkombinationen sind auf der folgenden Seite dokumentiert: https://github.com/mozilla/pdf.js/wiki/Frequently-Asked-Questions#faq-shortcuts
