@@ -348,3 +348,22 @@ Nützliche Links:
 - VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
 - VS Code Zusammenführungseditor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - Git Mergetool: https://git-scm.com/docs/git-mergetool
+
+# Git Versionsverlauf
+
+Die Vorlage enthält eine vorkonfigurierte Zeitleiste und eine Tabelle, die den Git-Änderungsverlauf des Projekts innerhalb des Dokuments visualisieren können.
+
+Wenn Ihr Dokument in ein öffentlich zugängliches GitHub-Repository hochgeladen wird, werden die visualisierten Commits automatisch mit dem GitHub-Repo verknüpft und das Profilbild des Committers angezeigt.
+
+Sie können die Zeitleiste oder die Tabelle mit den folgenden LaTeX-Befehlen einbinden:
+
+- Zeitleiste: `\IncludeHistoryTimeline`
+- Tabelle: `\IncludeHistoryTable`
+
+Die Konfigurationen finden Sie in der Datei `main.sty`. Sie können den Titel der generierten Zeitleiste ändern, die maximale Anzahl der in der Historie anzuzeigenden Commits festlegen und die zu ignorierenden Commits angeben.
+
+Beispiel für die Zeitachse und Tabelle des Git-Verlaufs:
+
+<img src="https://user-images.githubusercontent.com/28979769/185455755-6f28a102-b14a-40e9-a774-b19faf260cb1.png" alt="timeline" width="600" />
+
+<img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
