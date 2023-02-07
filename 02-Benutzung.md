@@ -367,3 +367,11 @@ Beispiel für die Zeitachse und Tabelle des Git-Änderungsverlaufs:
 <img src="https://user-images.githubusercontent.com/28979769/185455755-6f28a102-b14a-40e9-a774-b19faf260cb1.png" alt="timeline" width="600" />
 
 <img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
+
+# Automatische Veröffentlichung des Dokuments
+
+Diese Vorlage enthält einen vorkonfigurierten GitHub-Workflow, der Ihr Dokument erstellt und veröffentlicht, wenn sich das Dokument in einem Branch mit dem Namen `main` befindet. Standardmäßig ist der Veröffentlichungs-Teil deaktiviert.
+
+Um diesen zu aktivieren, verwenden Sie git, um einn neuen Tag mit dem Namen `build` zu erstellen.
+
+Wenn Sie mit der Git-CLI nicht vertraut sind, können Sie auch ein neues Release in Ihrem Github-Repository erstellen und es mit `build` taggen.
