@@ -30,7 +30,7 @@ diff -u scripts/install.bat
 @@ -10,4 +10,4 @@
   10
 - 11 set "gh_repo=hampoelz/LaTeX-Template"
-+ 11 set "gh_repo=<username>/<repo_name>"
++ 11 set "gh_repo=<Benutzername>/<Repo_Name>"
   12 set "remote_branch=main"
   13
 ```
@@ -45,7 +45,7 @@ diff -u scripts/update.bat
 @@ -12,4 +12,4 @@
   12
 - 13 set "gh_repo=hampoelz/LaTeX-Template"
-+ 13 set "gh_repo=<username>/<repo_name>"
++ 13 set "gh_repo=<Benutzername>/<Repo_Name>"
   14 set "remote_branch=main"
   15
 ```
@@ -61,7 +61,7 @@ diff -u scripts/update.sh
 @@ -12,4 +12,4 @@
   12
 - 13 gh_repo="hampoelz/LaTeX-Template"
-+ 13 gh_repo="<username>/<repo_name>"
++ 13 gh_repo="<Benutzername>/<Repo_Name>"
   14 remote_branch="main"
   15
 ```
@@ -87,4 +87,15 @@ curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scrip
 
 # Linux:
 curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/update.sh -o ../update.sh && bash ../update.sh && rm ../update.sh
+```
+
+# Verwendung
+
+Kurz gesagt, können Sie dasselbe [Erste-Schritte Tutorial](01-Erste-Schritte) für Ihre benutzerdefinierte Vorlage verwenden, Sie müssen nur `hampoelz/HTL_LaTeX-Template` durch `<Benutzername>/<Repo_Name>` in den Befehlen ersetzen.
+
+Als Beispiel im Tutorial [Automatische Einrichtung (Windows)](01-Erste-Schritte#automatische-einrichtung-windows):
+
+```diff
+- cmd /c curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
++ cmd /c curl -s https://raw.githubusercontent.com/<Benutzername>/<Repo_Name>/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
 ```
