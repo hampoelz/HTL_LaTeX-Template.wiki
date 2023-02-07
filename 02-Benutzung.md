@@ -82,3 +82,136 @@ diff -u styles/main.sty
 <br />
 
 Verwenden Sie in mehrsprachigen Dokumenten einfach eine Liste der erforderlichen Sprachen. Zum Beispiel `"cSpell.language": "en,de"` und `\usepackage[english,german]{babel}`
+
+# Vorkonfigurierte Befehle und Umgebungen
+
+Die Vorlage enthält einige vorkonfigurierte LaTeX-Befehle und -Umgebungen, um gängige Szenarien zu vereinfachen. Einige weniger häufige sind standardmäßig nicht aktiviert. Um diese zu aktivieren, müssen Sie diese in der Datei `styles/commands.sty` auskommentieren. Verfügbare Befehle und Umgebungen sind zusammen mit der dazugehörigen Dokumentation unten aufgeführt:
+
+## Titel mit HTL-Weiz Logo
+
+Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\htltitle{<Title>}`
+
+## HTL-Weiz Kopfzeile
+
+Verwenden Sie eine Kopfzeile mit dem Logo der HTL Weiz, einem Titel und etwas Inhalt _(z.B. einer Beschreibung)_.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** `fancyhdr`, `calc`
+- **Verwendung:** `\htlheader{<Titel>}{<Inhalt>}`
+
+## Benutzerdefinierte Textgröße
+
+Ändern Sie die Textgröße.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\tsize<Größe>{<Text>}`
+
+Verfügbare Textgrößen: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
+
+Daraus ergeben sich folgende Befehlskombinationen:
+
+- `\tsizetiny{<Text>}`
+- `\tsizescript{<Text>}`
+- `\tsizefootnote{<Text>}`
+- `\tsizesmall{<Text>}`
+- `\tsizenormal{<Text>}`
+- `\tsizelarge{<Text>}`
+- `\tsizeLarge{<Text>}`
+- `\tsizeLARGE{<Text>}`
+- `\tsizehuge{<Text>}`
+- `\tsizeHuge{<Text>}`
+
+## Zentrierter Titel mit Inhaltsverzeichnis
+
+Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beides vertikal auf der Seite mit einem leichten Versatz.
+
+- **Standardmäßig aktiviert:** Nein
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\maketitletoc`
+
+## Hervorheben von Text
+
+Hinterlegen Sie Text mit einer gelben Farbe.
+
+- **Standardmäßig aktiviert:** Ja
+- **Benötigte Pakete:** `xcolor`
+- **Verwendung:** `\hl{<Text>}`
+
+## Spalten mit benutzerdefinierter Breite ausrichten
+
+Fügen Sie rechtsbündige, zentrierte und linksbündige Tabellenspalten mit benutzerdefinierten Breiten hinzu.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** `array`
+- **Verwendung**:
+  ```latex
+  \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
+    ...
+  \end{tabular}
+  ```
+
+Verfügbare Spaltentypen:
+
+- `L{<width>}` _(linksbündige Spalte mit benutzerdefinierter Breite)_
+- `C{<width>}` _(mittig ausgerichtete Spalte mit benutzerdefinierter Breite)_
+- `R{<width>}` _(rechtsbündige Spalte mit benutzerdefinierter Breite)_
+
+### Betitelte Umgebung
+
+Rücken Sie den Inhalt der Umgebung um die Länge eines bestimmten Titels ein.
+
+- **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `enumitem`
+- **Verwendung**:
+  ```latex
+  \begin{titled}{<Title>}
+    ...
+  \end{titled}
+  ```
+- **Beispiel**:
+  ```latex
+  \begin{titled}{lorem ipsum: }
+    Lorem ipsum\\
+    Lorem ipsum\\
+    ...
+  \end{titled}
+  ```
+
+Ausgabe des Beispiels:
+```
+lorem ipsum: Lorem ipsum  
+             Lorem ipsum  
+             ...  
+```
+
+## Box mit verbleibender Seitengröße
+
+Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwenden können. Wobei `\restspace` durch den verbleibenden vertikalen Platz ersetzt wird, der auf der aktuellen Seite verfügbar ist.
+
+- **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `tcolorbox`
+- **Verwendung**:
+  ```latex
+  \begin{restofpage}[<options>]
+    ...
+  \end{restofpage}
+  ```
+- **Beispiel**:
+  ```latex
+  \begin{restofpage}[frame style, boxrule=0.5pt]
+    \includegraphics[height=\restspace]{images/lorem_picsum.jpg}
+  \end{restofpage}
+  ```
+
+## Grauer Kasten
+
+Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
+
+- **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `tcolorbox`
+- **Verwendung:** `\graybox{<Text>}`
