@@ -218,7 +218,7 @@ Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 
 # Vorkonfigurierte Skripte/Tasks
 
-Es gibt einige vorkonfigurierte Tasks in VS Code. Sie können Tasks über "Gehe zu Datei ..." (<kbd>ctrl</kbd>+<kbd>P</kbd>) ausführen, indem Sie `task`, Leerzeichen und den Befehlsnamen eingeben. Zum Beispiel `task update template`.
+Es gibt einige vorkonfigurierte Tasks in VS Code. Sie können Tasks über "Gehe zu Datei ..." (<kbd>strg</kbd>+<kbd>P</kbd>) ausführen, indem Sie `task`, Leerzeichen und den Befehlsnamen eingeben. Zum Beispiel `task update template`.
 
 Die folgenden VS Code Tasks sind verfügbar:
 
@@ -322,3 +322,29 @@ Jetzt können Sie Teile Ihres LaTeX-Dokuments mit der Markupsprache Markdown sch
 ```
 
 Um externe Markdown-Dateien einzubinden, können Sie `\markdownInput{<Datei>}` verwenden.
+
+# Aktualisieren
+
+Wenn neue Änderungen in das Vorlagen-Repository übertragen werden, können Sie Ihr Dokument mit dem integrierten Aktualisierungsskript aktualisieren, um die Änderungen einfach auf Ihr Dokument anzuwenden.
+
+Das Öffnen eines Dokuments mit VS Code öffnet ein neues Konsolenfenster, welches automatisch den `check template updates` Task ausführt und Sie über neue Updates benachrichtigt.
+
+Abschließend muss zum Aktualisieren der Task `update template` ausgeführt werden (z.B. über "Gehe zu Datei ..." (<kbd>strg</kbd>+<kbd>P</kbd>), indem Sie `task update template` eingeben). Sie können nun zwischen den beiden Optionen `run or continue` und `abort` wählen:
+
+- `run or continue`: Starten Sie den Update-Vorgang oder fahren Sie fort, nachdem das Update zu Konflikten geführt hat.
+- `abort`: Brechen Sie den Aktualisierungsvorgang ab und stellen Sie den Zustand vor der Aktualisierung wieder her. Kann nur ausgeführt werden, nachdem das Update zu Konflikten geführt hat.
+
+**Aktualisierungskonflikte**
+
+Wenn es Konflikte gibt, die nicht automatisch gelöst werden können, fordert das Aktualisierungsskript dazu auf, die Konflikte manuell zu lösen.
+
+Konflikte können über Git-Befehlszeilentools oder über den VS Code Zusammenführungseditor _(Merge-Editor)_ gelöst werden.
+
+In Konflikt stehende Dateien werden in der Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>) unter dem Abschnitt "Änderungen zusammenführen" aufgelistet. Ein Klick auf einen Eintrag öffnet den Merge-Editor. Nachdem die Konflikte gelöst wurden, kann die Zusammenführung im Editor mit dem "Zusammenführen abschließen"-Button akzeptiert werden, oder die Änderungen werden in der Versionskontrollansicht gestaged.
+
+Um das Update abzuschließen, muss der Task `update template` erneut mit der Option `run or continue` ausgeführt werden.
+
+Nützliche Links:
+- VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
+- VS Code Zusammenführungseditor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
+- Git Mergetool: https://git-scm.com/docs/git-mergetool
