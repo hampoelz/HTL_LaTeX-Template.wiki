@@ -1,3 +1,13 @@
+**Inhaltsverzeichnis**
+
+* [Einführung](#einf%C3%BChrung)
+* [Erforderliche Änderungen](#erforderliche-%C3%A4nderungen)
+* [Optionale Änderungen](#optionale-%C3%A4nderungen)
+* [Aktualisierung](#aktualisierung)
+* [Verwendung](#verwendung)
+* [Empfehlungen](#empfehlungen)
+  * [Branch-Schutz](#branch-schutz)
+
 # Einführung
 
 Sie können auf der Grundlage dieses Projekts Ihre eigene LaTeX-Vorlage erstellen, alles anpassen und eigene Funktionen hinzufügen und dann Ihre Dokumente darauf aufbauen, als ob Sie dieses Projekt als Vorlage verwenden würden. Ihr Dokument wird dann basierend auf der von Ihnen erstellten Vorlage aktualisiert, und Sie können Ihre Vorlage basierend auf dieser Vorlage aktualisieren.
@@ -102,7 +112,7 @@ Als Beispiel im Tutorial [Automatische Einrichtung (Windows)](01-Erste-Schritte#
 
 # Empfehlungen
 
-## Branch protection
+## Branch-Schutz
 
 Der Updater verwendet die Commit-SHAs Ihrer Vorlage, um zu ermitteln, wie aktuell Ihr Dokument ist. Wenn Sie den Commit-Verlauf ändern, zum Beispiel durch ein Rebase, funktioniert der Updater nicht wie vorgesehen.
 
