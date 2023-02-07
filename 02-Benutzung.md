@@ -362,7 +362,7 @@ Sie können die Zeitleiste oder die Tabelle mit den folgenden LaTeX-Befehlen ein
 
 Die Konfigurationen finden Sie in der Datei `main.sty`. Sie können den Titel der generierten Zeitleiste ändern, die maximale Anzahl der in der Historie anzuzeigenden Commits festlegen und die zu ignorierenden Commits angeben.
 
-Beispiel für die Zeitachse und Tabelle des Git-Verlaufs:
+Beispiel für die Zeitachse und Tabelle des Git-Änderungsverlaufs:
 
 <img src="https://user-images.githubusercontent.com/28979769/185455755-6f28a102-b14a-40e9-a774-b19faf260cb1.png" alt="timeline" width="600" />
 
