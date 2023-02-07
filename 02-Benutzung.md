@@ -215,3 +215,14 @@ Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 - **Standardmäßig aktiviert:** Nein
 - **Benötigte Pakete:** `tcolorbox`
 - **Verwendung:** `\graybox{<Text>}`
+
+# Vorkonfigurierte Skripte/Tasks
+
+Es gibt einige vorkonfigurierte Tasks in VS Code. Sie können Tasks über "Gehe zu Datei ..." (<kbd>ctrl</kbd>+<kbd>P</kbd>) ausführen, indem Sie `task`, Leerzeichen und den Befehlsnamen eingeben. Zum Beispiel `task update template`.
+
+Die folgenden VS Code Tasks sind verfügbar:
+
+- `clean`: Entfernen Sie alle temporären Dateien
+- `update template`: Ziehen Sie Vorlagenänderungen in Ihr Dokument
+- `check template updates`: Überprüfen Sie, ob die Vorlage neue Änderungen enthält
+- `install requirements`: Installieren und konfigurieren Sie alle erforderliche Software (nur Windows)
