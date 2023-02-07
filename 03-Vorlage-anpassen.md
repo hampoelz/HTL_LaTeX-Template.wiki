@@ -99,3 +99,18 @@ Als Beispiel im Tutorial [Automatische Einrichtung (Windows)](01-Erste-Schritte#
 - cmd /c curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
 + cmd /c curl -s https://raw.githubusercontent.com/<Benutzername>/<Repo_Name>/main/scripts/install.bat -o "LaTeXDocument.bat" && ".\LaTeXDocument.bat"
 ```
+
+# Empfehlungen
+
+Der Updater verwendet die Commit-SHAs Ihrer Vorlage, um zu ermitteln, wie aktuell Ihr Dokument ist. Wenn Sie den Commit-Verlauf ändern, zum Beispiel durch ein Rebase, funktioniert der Updater nicht wie vorgesehen.
+
+Um solche Probleme zu vermeiden, wird empfohlen, Ihren Haupt-Branch zu schützen, damit Änderungen nur durch Pull-Requests zugelassen werden:
+
+1. Öffnen Sie die Seite `Settings`->`Branches` des Github-Repositorys Ihrer Vorlage
+2. Fügen Sie eine neue Regel für Ihren Haupt-Branch hinzu und aktivieren Sie die folgenden Optionen:
+   * [x] Require a pull request before merging
+   * [x] Require status checks to pass before merging
+     * [x] Require branches to be up to date before merging
+   * [x] Do not allow bypassing the above settings
+
+Weitere Informationen zum Zweigschutz finden Sie unter [https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about- geschützte Zweige]()
