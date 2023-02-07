@@ -7,16 +7,16 @@
 
 ```
 LaTeX-Document/         
- +-- images/            # put your figures in here
- +-- out/               # temporary and log files
- |   +-- main.pdf       # output pdf is also saved in the out folder
+ +-- images/            # Platz für Ihre Bilder, Diagramme, etc.
+ +-- out/               # Temporäre- und Protokoll-dateien
+ |   +-- main.pdf       # Erstellte PDF wird auch im out-Ordner gespeichert
  +-- scripts/           
- +-- src/               # additional tex files eg. for sections
+ +-- src/               # Zusätzliche tex-Dateien zB. für Abschnitte
  +-- styles/            
- |   +-- commands.sty   # enable/disable predefined commands and environments
- |   +-- custom.sty     # place for your own styles
- |   +-- history.sty    # style file for the git history
- |   +-- main.sty       # configurations, enable/disable predefined packages
- +-- main.tex           # main file for writing the document
- +-- references.bib     # file for bibtex references when enabled
+ |   +-- commands.sty   # Aktivieren/Deaktivieren vordefinierter Befehle und Umgebungen
+ |   +-- custom.sty     # Platz für Ihre eigenen Stile
+ |   +-- history.sty    # Style-Datei für den Git-Verlauf
+ |   +-- main.sty       # Konfigurationen, Aktivieren/Deaktivieren vordefinierter Pakete
+ +-- main.tex           # Hauptdatei zum Schreiben des Dokuments
+ +-- references.bib     # Datei für Bibtex-Referenzen, wenn aktiviert
 ```
