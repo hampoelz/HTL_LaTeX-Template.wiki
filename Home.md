@@ -7,18 +7,29 @@
 > ⚠ Work in Progress ⚠ ... further information will be available soon
 
 # Besonderheiten
-- Ein-Klick-Einrichtung der Umgebung unter Windows
-- Vorkonfiguriertes VS Code für die Nutzung mit LaTeX
-- Automatische Erstellung und Veröffentlichung des Dokuments auf GitHub _(wenn GitHub verwendet wird)_
-- Einfaches Update-System _(halten Sie Ihre Dokumente auf dem neuesten Stand mit der Vorlage)_
-- Update-Benachrichtigung beim Öffnen des Projekts
+
+**Einsteiger Freundlich**
+- Ein-Klick-Installation der kompletten LaTeX-Umgebung unter Windows
 - Übersichtliche und geläufige Projektstruktur wie in anderen Projekten
-- Task zum Bereinigen des Projekts _(temporäre Dateien werden entfernt)_
 - Vorkonfigurierte LaTeX-Befehle und -Umgebungen
-- Automatische Erstellung eines Versionsverlaufs mit Hilfe von Git _(und GitHub)_
-- Alles ist individualisierbar
-- Die Vorlage kann angepasst und als eigene Vorlage übernommen werden, welche dann ebenfalls Updates unterstützt
-- Optimiert für die Git-Versionsverwaltung
+
+**Optimiert für die Nutzung mit VS Code**
+- Vorkonfiguriertes VS Code für die Nutzung mit LaTeX
+- Unterstützt [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), [LaTeX Utilities](https://marketplace.visualstudio.com/items?itemName=tecosaur.latex-utilities), [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) und [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) sowie noch viele weitere beliebte Erweiterungen
+- Nutzen Sie die Flexibilität von VS Code, um Ihre Dokumente auf dem Gerät Ihrer Wahl zu bearbeiten und Ihre IDE an Ihre Bedürfnisse anzupassen
+
+**Einfache Updates**
+- Halten Sie Ihre Dokumente auf dem neuesten Stand der Vorlage
+- Benachrichtigung über Updates beim Öffnen des Projekts
+
+**Git und GitHub Integration**
+- Vollständig kompatibel mit der Git-Versionsverwaltung
+- Automatische Generierung eines Versionsverlaufs im Dokument
+- Automatische Erstellung und Veröffentlichung des Dokuments auf GitHub _(wenn GitHub verwendet wird)_
+
+**Anpassbar**
+- Alles lässt sich individuell anpassen und konfigurieren
+- Die Vorlage kann angepasst und als eigene Vorlage übernommen werden _(Erweiterte Funktionen wie Updates und Git/GitHub-Integration können dabei ebenfalls übernommen werden)_
 
 # Inhaltsverzeichnis
 
