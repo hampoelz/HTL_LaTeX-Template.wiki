@@ -16,6 +16,7 @@ LaTeX-Document/
  |   +-- commands.sty   # Aktivieren/Deaktivieren vordefinierter Befehle und Umgebungen
  |   +-- custom.sty     # Platz für Ihre eigenen Stile
  |   +-- history.sty    # Style-Datei für den Git-Verlauf
+ |   +-- htbla.sty      # Vorkonfigurierte Befehle für die HTL-Weiz
  |   +-- main.sty       # Konfigurationen, Aktivieren/Deaktivieren vordefinierter Pakete
  +-- main.tex           # Hauptdatei zum Schreiben des Dokuments
  +-- references.bib     # Datei für Bibtex-Referenzen, wenn aktiviert
