@@ -74,7 +74,7 @@ Wenn Sie eine Debian-basierte Distribution verwenden, können Sie mit den folgen
 sudo apt install git perl jq
 
 # vs-code installieren
-# credits: https://code.visualstudio.com/docs/setup/linux
+# Quelle: https://code.visualstudio.com/docs/setup/linux
 sudo apt install wget gpg
 wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
 sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
@@ -89,7 +89,7 @@ sudo apt install code
 sudo apt install texlive-full
 
 # ... oder texlive-full ohne Dokumentationen, Sprachpakete und CJK-Pakete installieren ...
-# credits: https://gist.github.com/shivams/0e62b79aaef345560c11aa1862b7029c
+# Quelle: https://gist.github.com/shivams/0e62b79aaef345560c11aa1862b7029c
 sudo apt install `sudo apt --assume-no install texlive-full | awk '/The following additional packages will be installed/{f=1;next} /Suggested packages/{f=0} f' | tr ' ' '\n' | grep -vP 'doc$' | grep -vP 'texlive-lang' | grep -vP 'latex-cjk' | tr '\n' ' '`
 
 # ... und installieren Sie die Sprachpakete einzeln. Zum Beispiel:
