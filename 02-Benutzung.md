@@ -21,3 +21,15 @@ LaTeX-Document/
  +-- main.tex           # Hauptdatei zum Schreiben des Dokuments
  +-- references.bib     # Datei für Bibtex-Referenzen, wenn aktiviert
 ```
+
+# Erstellen des Dokuments
+
+Das LaTeX-Dokument wird normalerweise durch Aufrufen des Befehls `Build LaTeX project` aus der Befehlspalette (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>P</kbd>) oder aus dem `TeX` Badge (<kbd>strg</kbd>+<kbd>alt</kbd>+<kbd>X</kbd>) erstellt. Um das Dokument direkt zu kompilieren, können Sie auch den Ausführen-Button in VS Code oder die Tastenkombination <kbd>strg</kbd>+<kbd>alt</kbd>+<kbd>B</kbd> verwenden.
+
+Der Status des aktuellen Builds wird durch eines der folgenden Abzeichen in der VS Code Statusleiste angezeigt:
+
+- `🗸`: Das Dokument wurde erfolgreich erstellt
+- `↻ Build`: Der Build wird ausgeführt
+- `✗`: Der Build wurde mit einem Fehler beendet
+
+Das aktuelle Build-Protokoll kann im `Ausgabe`-Tab (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) angezeigt werden, indem Sie `Latex Workshop` in der Dropdown-Liste auswählen. Alternativ wird das Protokoll auch in die Datei `out/main.log` geschrieben.
