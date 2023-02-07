@@ -49,3 +49,36 @@ Im Vorschau-Viewer unterstützte Tastenkombinationen sind auf der folgenden Seit
 Sie können den Mauszeiger über einige LaTeX-Ausdrücke bewegen, um zusätzliche Informationen wie Paketdokumentation oder Zitatdetails anzuzeigen. Gleichungen und Referenzen können ebenfalls direkt in der Vorschau angezeigt werden.
 
 Weitere Informationen zu Hover- und Vorschaufunktionen finden Sie unter: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
+
+# Dokumentensprache ändern
+
+Sie können die Sprache des Dokuments sowie die Sprache der Rechtschreibprüfung ändern:
+
+**Rechtschreibprüfungssprache:** Ändern Sie in der Datei `.vscode/settings.json` die Eigenschaft `cSpell.language` in Ihren [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639-1)-Sprachcode:
+```diff
+diff -u .vscode/settings.json
+@@ -3,4 +3,4 @@
+  3     "git.pullTags": false,
+  4     "git.mergeEditor": true,
+- 5     "cSpell.language": "en",
++ 5     "cSpell.language": "de",
+  6     "latex-workshop.latex.outDir": "%DIR%/out",
+```
+<br />
+
+**Dokumentsprache:** Ändern Sie in der Datei `styles/main.sty` die Konfiguration `\usepackage[english]{babel}` auf Ihre Sprache:
+```diff
+diff -u styles/main.sty
+@@ -26,7 +26,7 @@
+  26 % ========================================
+  27 %              Configurations             
+  28 % ========================================
+  29 
+  30 % --------------- language ---------------
+- 31 \usepackage[english]{babel}
++ 31 \usepackage[german]{babel}
+  32 
+```
+<br />
+
+Verwenden Sie in mehrsprachigen Dokumenten einfach eine Liste der erforderlichen Sprachen. Zum Beispiel `"cSpell.language": "en,de"` und `\usepackage[english,german]{babel}`
