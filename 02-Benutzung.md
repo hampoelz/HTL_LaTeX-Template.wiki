@@ -43,3 +43,9 @@ Wenn Sie Ihr Dokument in einem separaten Fenster in der Vorschau anzeigen möcht
 Die Vorschau wird automatisch aktualisiert, sobald Sie Ihre `.tex` Datei speichern. (z.B. mit der Tastenkombination <kbd>strg</kbd>+<kbd>S</kbd>) Je nach Größe des Dokuments kann es einige Zeit dauern, bis Ihre Änderungen sichtbar werden, da das Dokument zunächst im Hintergrund kompiliert wird.
 
 Im Vorschau-Viewer unterstützte Tastenkombinationen sind auf der folgenden Seite dokumentiert: https://github.com/mozilla/pdf.js/wiki/Frequently-Asked-Questions#faq-shortcuts
+
+# Hovering- und Vorschaufunktionen
+
+Sie können den Mauszeiger über einige LaTeX-Ausdrücke bewegen, um zusätzliche Informationen wie Paketdokumentation oder Zitatdetails anzuzeigen. Gleichungen und Referenzen können ebenfalls direkt in der Vorschau angezeigt werden.
+
+Weitere Informationen zu Hover- und Vorschaufunktionen finden Sie unter: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
