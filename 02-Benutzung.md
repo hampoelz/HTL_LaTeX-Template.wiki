@@ -226,3 +226,99 @@ Die folgenden VS Code Tasks sind verfügbar:
 - `update template`: Ziehen Sie Vorlagenänderungen in Ihr Dokument
 - `check template updates`: Überprüfen Sie, ob die Vorlage neue Änderungen enthält
 - `install requirements`: Installieren und konfigurieren Sie alle erforderliche Software (nur Windows)
+
+# Empfohlene und vorkonfigurierte Pakete
+
+Einige nützliche Pakete können in der Datei `styles/main.sty` im Abschnitt "Enable or disable packages" aktiviert werden. Um ein Paket zu aktivieren, kommentieren Sie die entsprechende Zeile aus. In manchen Fällen müssen mehrere Zeilen auskommentiert werden. Verwandte Zeilen sind mit `|` gekennzeichnet.
+
+## Literaturverwaltung
+
+Um die Bibliographieverwaltung mit bibtex zu aktivieren, müssen Sie den Abschnitt "bibliography management" in der Datei `styles/main.sty` auskommentieren:
+
+```latex
+% ------- bibliography management --------
+\usepackage[                            % ┝ easier and more flexible bibliography management
+ backend=biber,                         % |
+ style=iso-numeric,                     % | or iso-authoryear
+]{biblatex}                             % |
+\addbibresource{references.bib}         % |
+```
+
+Jetzt können Sie Ihre Quellen zur Datei `references.bib` hinzufügen. Die Datei enthält bereits Beispiele, wie man ein Buch oder einen Wikipedia-Artikel als Quelle hinzufügt.
+
+Um Ihnen den Einstieg zu erleichtern, sind hier ein paar nützliche Bibtex-Befehle aufgelistet:
+
+- `\cite{<cite_key>}`: Fügen Sie einen Verweis auf die angegebene Quelle ein. Dabei ist `<cite_key>` der Name Ihrer Quelle, den Sie in der Datei `references.bib` angegeben haben.
+- `\cite[<Seite>]{<cite_key>}`: Fügen Sie einen Verweis auf die angegebene Quelle ein und verweisen Sie auf eine bestimmte Seite.
+- `\printbibliography`: Erstellen Sie ein Literaturverzeichnis der Quellen, auf die Sie sich beziehen.
+- `\nocite{*}`: Nehmen Sie beim Erstellen des Literaturverzeichnisses alle Einträge aus der Datenbank auf, unabhängig davon, ob sie referenziert sind oder nicht.
+
+Nützliche Links:
+- Bibtex-Wiki: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
+- Verwendung von Bibtex: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
+
+## Code mit Syntaxhervorhebung einfügen
+
+Um die Code-Hervorhebung mit dem minted Paket zu aktivieren, müssen Sie den Abschnitt "source code formatting" in der Datei `styles/main.sty` auskommentieren:
+
+```latex
+% -------- source code formatting --------
+\PassOptionsToPackage{outputdir=\auxDir}{minted}\usepackage{minted}
+```
+
+Jetzt können Sie mit der `minted` Umgebung einen Code mit Syntaxhervorhebung hinzufügen:
+
+```latex
+\begin{minted}[<Syntax>]
+  ...
+\end{minted}
+```
+
+Um beispielsweise Python-Quellcode hervorzuheben, können Sie die Umgebung wie folgt verwenden:
+
+```latex
+\begin{minted}[python]
+  for x in "banana":
+    print(x)
+\end{minted}
+```
+
+Um Quellcode aus einer Datei zu importieren, können Sie `\inputminted{<Syntax>}{<Datei>}` verwenden.
+
+> ℹ️ Information
+>
+> Das minted Paket verwendet das Pygments Python-Modul zur Syntaxhervorhebung.
+> Daher muss Python auf Ihrem System installiert sein. Sie können es von der [Python-Website](https://www.python.org/downloads/) herunterladen oder den Paketmanager Ihres Betriebssystems verwenden.
+>
+> Manche Python-Distributionen enthalten Pygments nicht _(siehe einige der Optionen unter "Alternative Implementations" auf der Python-Site)_. Daher müssen Sie Pygments möglicherweise manuell mit pip installieren: `pip install Pygments`.
+
+## Markdown einfügen
+
+Um die Markdown-Unterstützung zu aktivieren, müssen Sie die Zeile "markdown support" des Abschnitts "markdown support" in der Datei `styles/main.sty` entfernen:
+
+```latex
+% ----------- markdown support -----------
+
+    % ::::::: configuration ::::::::
+    % \PassOptionsToPackage{smartEllipses}{markdown}                  % enable ellipses
+    % \PassOptionsToPackage{hashEnumerators}{markdown}                % enable additional list declarations
+    % \PassOptionsToPackage{pipeTables,tableCaptions}{markdown}       % enable tables
+    % \PassOptionsToPackage{fencedCode}{markdown}                     % enable inline code-blocks
+    % \PassOptionsToPackage{inlineFootnotes}{markdown}                % enable inline footnotes
+    % \PassOptionsToPackage{hybrid}{markdown}                         % enable LaTeX in markdown
+    %::::::::::::::::::::::::::::::
+
+\usepackage{markdown}\def\markdownOptionOutputDir{\auxDir}          % markdown support
+```
+
+Die Markdown-Integration bietet einige Konfigurationsoptionen, um Unterstützung für Tabellen, Fußnoten und mehr hinzuzufügen. Je nach Anforderung können die Zeilen im Abschnitt "markdown support" unter "configuration" zur Konfiguration auskommentiert werden.
+
+Jetzt können Sie Teile Ihres LaTeX-Dokuments mit der Markupsprache Markdown schreiben:
+
+```latex
+\begin{markdown}
+  ...
+\end{markdown}
+```
+
+Um externe Markdown-Dateien einzubinden, können Sie `\markdownInput{<Datei>}` verwenden.
