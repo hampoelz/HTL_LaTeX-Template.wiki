@@ -76,3 +76,15 @@ diff -u scripts/update.sh
 - `remote_branch`: Branch des Vorlagen-Repositorys, aus dem Änderungen gezogen werden.
 
 Weitere Informationen und eine ausführliche Dokumentation dazu finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#optional-changes](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#optional-changes), jedoch nur in englischer Sprache.
+
+# Aktualisierung
+
+Um Ihre benutzerdefinierte Vorlage mit den neuesten Änderungen aus diesem Projekt zu aktualisieren, führen Sie einen der folgenden Befehle im Stammordner Ihrer Vorlage aus:
+
+```bash
+# Windows:
+curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/update.bat -o ..\update.bat && ..\update.bat && del ..\update.bat
+
+# Linux:
+curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/update.sh -o ../update.sh && bash ../update.sh && rm ../update.sh
+```
