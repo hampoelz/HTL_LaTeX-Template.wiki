@@ -15,3 +15,55 @@ Sie können auf der Grundlage dieses Projekts Ihre eigene LaTeX-Vorlage erstelle
 4. Committen und Pushen Sie die Änderungen
 
 # Erforderliche Änderungen
+
+> ℹ️ Notiz
+>
+> In den erforderlichen Schritten müssen Sie lediglich `HTL_LaTeX-Template` durch `<Benutzername>/<Repo_Name>` ersetzen, was Ihre eigenen Informationen über das neu erstellte Repository sind.
+> In meinem Fall wäre es zum Beispiel `hampoelz/CustomTemplate`.
+
+### Datei "`scripts/install.bat`"
+_(für Windows-Nutzung)_
+
+Aktualisieren Sie die Variable `gh_repo` _(Zeile 11)_:
+```diff
+diff -u scripts/install.bat
+@@ -10,4 +10,4 @@
+  10
+- 11 set "gh_repo=hampoelz/LaTeX-Template"
++ 11 set "gh_repo=<username>/<repo_name>"
+  12 set "remote_branch=main"
+  13
+```
+<br />
+
+### Datei "`scripts/update.bat`"
+_(für Windows-Nutzung)_
+
+Aktualisieren Sie die Variable `gh_repo` _(Zeile 13)_:
+```diff
+diff -u scripts/update.bat
+@@ -12,4 +12,4 @@
+  12
+- 13 set "gh_repo=hampoelz/LaTeX-Template"
++ 13 set "gh_repo=<username>/<repo_name>"
+  14 set "remote_branch=main"
+  15
+```
+
+<br />
+
+### Datei "`scripts/update.sh`"
+_(für Linux-Nutzung)_
+
+Aktualisieren Sie die Variable `gh_repo` _(Zeile 13)_:
+```diff
+diff -u scripts/update.sh
+@@ -12,4 +12,4 @@
+  12
+- 13 gh_repo="hampoelz/LaTeX-Template"
++ 13 gh_repo="<username>/<repo_name>"
+  14 remote_branch="main"
+  15
+```
+
+<br />
