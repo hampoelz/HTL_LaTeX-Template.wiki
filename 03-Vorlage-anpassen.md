@@ -67,3 +67,12 @@ diff -u scripts/update.sh
 ```
 
 <br />
+
+# Optionale Änderungen
+
+- `ignore_SHAs`: Commits aus der Vorlage, die beim Aktualisieren oder Erstellen eines Dokuments nicht übernommen werden.
+- `commit_msg`: Commit-Nachricht, die verwendet wird, wenn Änderungen aus der Vorlage in das Dokument übernommen werden.
+- `commit_descr`: Beschreibung welche zur Commit-Nachricht hinzugefügt wird.
+- `remote_branch`: Branch des Vorlagen-Repositorys, aus dem Änderungen gezogen werden.
+
+Weitere Informationen und eine ausführliche Dokumentation dazu finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#optional-changes](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#optional-changes), jedoch nur in englischer Sprache.
