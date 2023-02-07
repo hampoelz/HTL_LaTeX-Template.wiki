@@ -102,6 +102,8 @@ Als Beispiel im Tutorial [Automatische Einrichtung (Windows)](01-Erste-Schritte#
 
 # Empfehlungen
 
+## Branch protection
+
 Der Updater verwendet die Commit-SHAs Ihrer Vorlage, um zu ermitteln, wie aktuell Ihr Dokument ist. Wenn Sie den Commit-Verlauf ändern, zum Beispiel durch ein Rebase, funktioniert der Updater nicht wie vorgesehen.
 
 Um solche Probleme zu vermeiden, wird empfohlen, Ihren Haupt-Branch zu schützen, damit Änderungen nur durch Pull-Requests zugelassen werden:
@@ -113,4 +115,4 @@ Um solche Probleme zu vermeiden, wird empfohlen, Ihren Haupt-Branch zu schützen
      * [x] Require branches to be up to date before merging
    * [x] Do not allow bypassing the above settings
 
-Weitere Informationen zum Zweigschutz finden Sie unter [https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about- geschützte Zweige]()
+_Weitere Informationen zum Branch-Schutz finden Sie unter https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches_
