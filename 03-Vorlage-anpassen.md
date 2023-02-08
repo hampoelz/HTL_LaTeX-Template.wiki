@@ -85,7 +85,7 @@ diff -u scripts/update.sh
 - `commit_descr`: Beschreibung welche zur Commit-Nachricht hinzugefügt wird.
 - `remote_branch`: Branch des Vorlagen-Repositorys, aus dem Änderungen gezogen werden.
 
-_Weitere Informationen und eine ausführliche Dokumentation dazu finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#optional-changes](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#optional-changes), jedoch nur in englischer Sprache._
+_Weitere Informationen und eine ausführliche Dokumentation dazu finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#optional-changes](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#optional-changes)._
 
 # Aktualisierung
 
