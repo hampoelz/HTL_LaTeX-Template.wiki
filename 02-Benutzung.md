@@ -317,7 +317,7 @@ Um Quellcode aus einer Datei zu importieren, können Sie `\inputminted{<Syntax>}
 
 ## Markdown einfügen
 
-Um die Markdown-Unterstützung zu aktivieren, müssen Sie die Zeile "markdown support" des Abschnitts "markdown support" in der Datei `styles/main.sty` entfernen:
+Um die Markdown-Unterstützung zu aktivieren, müssen Sie die Zeile "markdown support" des Abschnitts "markdown support" in der Datei `styles/main.sty` auskommentieren:
 
 ```latex
 % ----------- markdown support -----------
