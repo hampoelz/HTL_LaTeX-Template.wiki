@@ -112,6 +112,8 @@ Als Beispiel im Tutorial [Automatische Einrichtung (Windows)](01-Erste-Schritte#
 
 # Empfehlungen
 
+Bei den folgenden Abschnitten handelt es sich lediglich um Empfehlungen. Sie können also die Beispiele an Ihre eigenen Bedürfnisse anpassen.
+
 ## Branch-Schutz
 
 Der Updater verwendet die Commit-SHAs Ihrer Vorlage, um zu ermitteln, wie aktuell Ihr Dokument ist. Wenn Sie den Commit-Verlauf ändern, zum Beispiel durch ein Rebase, funktioniert der Updater nicht wie vorgesehen.
@@ -126,3 +128,16 @@ Um solche Probleme zu vermeiden, wird empfohlen, Ihren Haupt-Branch zu schützen
    * [x] Do not allow bypassing the above settings
 
 _Weitere Informationen zum Branch-Schutz finden Sie unter https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches_
+
+## Squash merging
+
+Um unnötige Commits zu vermeiden, sollten die Pull-Requests mit Squash zusammengeführt werden, um alle Commits aus dem Head-Zweig in einem einzigen Commit im Base-Zweig zu kombinieren. Seien Sie sich jedoch bewusst, dass dadurch ein neuer Commit mit einem neuen SHA erzeugt wird. Dies ist jedoch nur eine Empfehlung und Sie sollten selbst entscheiden, welche Merge-Strategie für jeden einzelnen Merge am sinnvollsten ist.
+
+Um nicht versehentlich eine andere Zusammenführungsoption zu verwenden, können Sie nur Squash-Zusammenführungen zulassen:
+
+1. Öffnen Sie die Seite `Settings` des Github-Repositorys Ihrer Vorlage
+2. Aktivieren/Deaktivieren Sie die folgenden Optionen im Abschnitt "Pull Requests":
+   * [ ] Allow merge commits
+   * [x] Allow squash merging
+     * Default to pull request title and commit details
+   * [ ] Allow rebase merging
