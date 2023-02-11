@@ -7,6 +7,7 @@
 * [Verwendung](#verwendung)
 * [Empfehlungen](#empfehlungen)
   * [Branch-Schutz](#branch-schutz)
+  * [Squash merging](#squash-merging)
 
 # Einführung
 
