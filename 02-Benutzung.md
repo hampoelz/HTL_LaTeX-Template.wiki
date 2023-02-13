@@ -55,7 +55,7 @@ Der Status des aktuellen Builds wird durch eines der folgenden Abzeichen in der 
 - `↻ Build`: Der Build wird ausgeführt
 - `✗`: Der Build wurde mit einem Fehler beendet
 
-Das aktuelle Build-Protokoll kann im `Ausgabe`-Tab (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) angezeigt werden, indem Sie `Latex Workshop` in der Dropdown-Liste auswählen. Alternativ wird das Protokoll auch in die Datei `out/main.log` geschrieben.
+Das aktuelle Build-Protokoll kann im `Ausgabe`-Tab (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>U</kbd>) angezeigt werden, indem Sie `Latex Compiler` in der Dropdown-Liste auswählen. Alternativ wird das Protokoll auch in die Datei `out/main.log` geschrieben.
 
 # Dokumentvorschau
 
