@@ -35,3 +35,9 @@
 * [01 Erste Schritte](01-Erste-Schritte)
 * [02 Benutzung](02-Benutzung)
 * [03 Vorlage anpassen](03-Vorlage-anpassen)
+
+# Beispiele
+
+* https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft
+* https://github.com/hampoelz/HTL_Energieversorgung
+* https://github.com/hampoelz/HTL_Lastenlift
