@@ -115,6 +115,7 @@ Die Vorlage enthält einige vorkonfigurierte LaTeX-Befehle und -Umgebungen, um g
 Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
 
 - **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
 - **Verwendung:** `\htltitle{<Title>}`
 
 ## HTL-Weiz Kopfzeile
@@ -122,6 +123,7 @@ Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
 Verwenden Sie eine Kopfzeile mit dem Logo der HTL Weiz, einem Titel und etwas Inhalt _(z.B. einer Beschreibung)_.
 
 - **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** `fancyhdr`, `calc`
 - **Verwendung:** `\usehtlheader{<Titel>}{<Inhalt>}`
 
 ## Benutzerdefinierte Textgröße
@@ -129,6 +131,7 @@ Verwenden Sie eine Kopfzeile mit dem Logo der HTL Weiz, einem Titel und etwas In
 Ändern Sie die Textgröße.
 
 - **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
 - **Verwendung:** `\tsize<Größe>{<Text>}`
 
 Verfügbare Textgrößen: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
@@ -151,6 +154,7 @@ Daraus ergeben sich folgende Befehlskombinationen:
 Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beides vertikal auf der Seite mit einem leichten Versatz.
 
 - **Standardmäßig aktiviert:** Nein
+- **Erforderliche Pakete:** keine
 - **Verwendung:** `\maketitletoc`
 
 ## Hervorheben von Text
@@ -158,6 +162,7 @@ Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beid
 Hinterlegen Sie Text mit einer gelben Farbe.
 
 - **Standardmäßig aktiviert:** Ja
+- **Benötigte Pakete:** `xcolor`
 - **Verwendung:** `\hl{<Text>}`
 
 ## Spalten mit benutzerdefinierter Breite ausrichten
@@ -165,6 +170,7 @@ Hinterlegen Sie Text mit einer gelben Farbe.
 Fügen Sie rechtsbündige, zentrierte und linksbündige Tabellenspalten mit benutzerdefinierten Breiten hinzu.
 
 - **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** `array`
 - **Verwendung**:
   ```latex
   \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
@@ -183,6 +189,7 @@ Verfügbare Spaltentypen:
 Rücken Sie den Inhalt der Umgebung um die Länge eines bestimmten Titels ein.
 
 - **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `enumitem`
 - **Verwendung**:
   ```latex
   \begin{titled}{<Title>}
@@ -210,6 +217,7 @@ lorem ipsum: Lorem ipsum
 Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwenden können. Wobei `\restspace` durch den verbleibenden vertikalen Platz ersetzt wird, der auf der aktuellen Seite verfügbar ist.
 
 - **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `tcolorbox`
 - **Verwendung**:
   ```latex
   \begin{restofpage}[<options>]
@@ -228,6 +236,7 @@ Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwend
 Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 
 - **Standardmäßig aktiviert:** Nein
+- **Benötigte Pakete:** `tcolorbox`
 - **Verwendung:** `\graybox{<Text>}`
 
 # Vorkonfigurierte Skripte/Tasks
