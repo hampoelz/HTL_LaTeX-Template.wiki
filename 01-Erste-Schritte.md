@@ -36,6 +36,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 - eine TeX-Distribution _(zum Beispiel [miktex](https://miktex.org/) oder [texlive](https://www.tug.org/texlive/))_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
+- [lacheck](https://ctan.org/pkg/lacheck)
 
 Nachdem alles installiert wurde, erstellen Sie Ihr Dokument mit dieser Vorlage:
 
