@@ -17,12 +17,12 @@ Das Skript kann mehrere Male ausgeführt werden, um weitere Dokumente einzuricht
 2. Kopieren Sie den folgenden Befehl, fügen Sie ihn in die Adressleiste des Datei-Explorers oder in eine Eingabeaufforderung ein und drücken Sie die <kbd>Enter</kbd> Taste:
 
 ```ps
-cmd /c curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/install.bat -o LaTeXDocument.bat && .\LaTeXDocument.bat
+cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
 ```
 
 > ℹ️ Hinweis
 > 
-> Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocument` in dem Befehl durch den gewünschten Namen.
+> Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocument` am Anfang des Befehls durch den gewünschten Namen.
 
 _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage._
 
