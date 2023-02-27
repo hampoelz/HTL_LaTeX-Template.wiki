@@ -250,7 +250,7 @@ Verfügbare Spaltentypen:
 - `C{<width>}` _(mittig ausgerichtete Spalte mit benutzerdefinierter Breite)_
 - `R{<width>}` _(rechtsbündige Spalte mit benutzerdefinierter Breite)_
 
-### Betitelte Umgebung
+## Betitelte Umgebung
 
 Rücken Sie den Inhalt der Umgebung um die Länge eines bestimmten Titels ein.
 
