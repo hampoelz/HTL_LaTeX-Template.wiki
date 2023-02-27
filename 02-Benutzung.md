@@ -2,6 +2,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 
 **Inhaltsverzeichnis**
 
+* [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
 * [Erstellen des Dokuments](#erstellen-des-dokuments)
 * [Dokumentvorschau](#dokumentvorschau)
@@ -26,21 +27,86 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 * [Git Versionsverlauf](#git-versionsverlauf)
 * [Automatische Veröffentlichung des Dokuments](#automatische-ver%C3%B6ffentlichung-des-dokuments)
 
+# Grundlagen
+
+Um die Dokumentation dieser Vorlage zu verstehen und die bereitgestellten Funktionen nutzen zu können, sind keine Grundkenntnisse erforderlich. Allerdings ist die Vorlage im Grunde nur eine Sammlung von Werkzeugen und Konfigurationen. Daher sind Grundkenntnisse in LaTeX immer noch notwendig, um das gewünschte Ergebnis zu erzielen. Kenntnisse über VS Code und die Versionskontrolle Git sind für die fortgeschrittene Nutzung der Vorlage ebenfalls empfehlenswert.
+
+Um Ihnen den Einstieg in LaTeX zu erleichtern, finden Sie hier eine Sammlung von nützlichen Links:
+
+* Getting Started
+  * [Basics](https://en.wikibooks.org/wiki/LaTeX/Basics)
+  * [Modular Documents](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents)
+  * [FAQ](https://en.wikibooks.org/wiki/LaTeX/FAQ)
+  * [How to get help](https://en.wikibooks.org/wiki/LaTeX/How_to_get_help)
+
+* Common Elements
+  * [Document Structure](https://en.wikibooks.org/wiki/LaTeX/Document_Structure)
+  * [Text Formatting](https://en.wikibooks.org/wiki/LaTeX/Text_Formatting)
+  * [Paragraph Formatting](https://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)
+  * [Colors](https://en.wikibooks.org/wiki/LaTeX/Colors)
+  * [Fonts](https://en.wikibooks.org/wiki/LaTeX/Fonts)
+  * [List Structures](https://en.wikibooks.org/wiki/LaTeX/List_Structures)
+  * [Special Characters](https://en.wikibooks.org/wiki/LaTeX/Special_Characters)
+  * [Internationalization](https://en.wikibooks.org/wiki/LaTeX/Internationalization)
+  * [Rotations](https://en.wikibooks.org/wiki/LaTeX/Rotations)
+  * [Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
+  * [Title creation](https://en.wikibooks.org/wiki/LaTeX/Title_Creation)
+  * [Page Layout](https://en.wikibooks.org/wiki/LaTeX/Page_Layout)
+  * [Customizing Page Headers and Footers‎](https://en.wikibooks.org/wiki/LaTeX/Customizing_Page_Headers_and_Footers)
+  * [Importing Graphics](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics)
+  * [Floats, Figures and Captions](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
+  * [Footnotes and Margin Notes](https://en.wikibooks.org/wiki/LaTeX/Footnotes_and_Margin_Notes)
+  * [Hyperlinks](https://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
+  * [Labels and Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
+  * [Initials](https://en.wikibooks.org/wiki/LaTeX/Initials)
+
+* Mechanics
+  * [Errors and Warnings](https://en.wikibooks.org/wiki/LaTeX/Errors_and_Warnings)
+  * [Lengths](https://en.wikibooks.org/wiki/LaTeX/Lengths)
+  * [Counters](https://en.wikibooks.org/wiki/LaTeX/Counters)
+  * [Boxes](https://en.wikibooks.org/wiki/LaTeX/Boxes)
+  * [Rules and Struts](https://en.wikibooks.org/wiki/LaTeX/Rules_and_Struts)
+
+* Technical Text
+  * [Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+  * [Advanced Mathematics](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics)
+  * [Theorems](https://en.wikibooks.org/wiki/LaTeX/Theorems)
+  * [Chemical Graphics](https://en.wikibooks.org/wiki/LaTeX/Chemical_Graphics)
+  * [Algorithms](https://en.wikibooks.org/wiki/LaTeX/Algorithms)
+  * [Source Code Listings](https://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
+  * [Linguistics](https://en.wikibooks.org/wiki/LaTeX/Linguistics)
+
+* Special Pages
+  * [Indexing](https://en.wikibooks.org/wiki/LaTeX/Indexing)
+  * [Glossary](https://en.wikibooks.org/wiki/LaTeX/Glossary)
+  * [Bibliography Management](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
+  * [More Bibliographies](https://en.wikibooks.org/wiki/LaTeX/More_Bibliographies)
+
+* Special Documents
+  * [Scientific Reports (Bachelor Report, Master Thesis, Dissertation)](https://en.wikibooks.org/wiki/LaTeX/Scientific_Reports)
+  * [Letters](https://en.wikibooks.org/wiki/LaTeX/Letters)
+  * [Presentations](https://en.wikibooks.org/wiki/LaTeX/Presentations)
+  * [Teacher's Corner](https://en.wikibooks.org/wiki/LaTeX/Teacher%27s_Corner)
+  * [Curriculum Vitae](https://en.wikibooks.org/wiki/LaTeX/Curriculum_Vitae)
+  * [Academic Journals (MLA, APA, etc.)](https://en.wikibooks.org/wiki/LaTeX/Academic_Journals)
+
 # Projektordnerstruktur
+
+Die Vorlage verwendet eine gängige Ordnerstruktur, um auch größere Dokumente übersichtlich zu halten. Es wird daher empfohlen, sich an diese Ordnerstruktur zu halten. Dies ist jedoch nicht unbedingt erforderlich.
 
 ```
 LaTeX-Document/         
- +-- images/            # Platz für Ihre Bilder, Diagramme, etc.
- +-- out/               # Temporäre- und Protokoll-dateien
- |   +-- main.pdf       # Erstellte PDF wird auch im out-Ordner gespeichert
+ +-- images/            # Ordner für Ihre Bilder, Grafiken, ...
+ +-- out/               # Ordner für Temporär- und Protokolldateien
+ |   +-- main.pdf       # Fertige PDF-Datei (auch im out Ordner gespeichert)
  +-- scripts/           
- +-- src/               # Zusätzliche tex-Dateien zB. für Abschnitte
- +-- styles/            
- |   +-- commands.sty   # Aktivieren/Deaktivieren vordefinierter Befehle und Umgebungen
- |   +-- custom.sty     # Platz für Ihre eigenen Stile
- |   +-- history.sty    # Style-Datei für den Git-Verlauf
- |   +-- htbla.sty      # Vorkonfigurierte Befehle für die HTL-Weiz
- |   +-- main.sty       # Konfigurationen, Aktivieren/Deaktivieren vordefinierter Pakete
+ +-- src/               # Ordner für zusätzliche tex-Dateien für modulare Dokumente
+ +-- styles/            # Ordner für Stil- und Konfigurationsdateien
+ |   +-- commands.sty   # Datei, in der vordefinierte Befehle und Umgebungen aktivieren/deaktivieren werden
+ |   +-- custom.sty     # Stildatei für Ihre eigenen Stile, Befehle und Umgebungen
+ |   +-- history.sty    # Stildatei für den Git-Verlauf
+ |   +-- htbla.sty      # Datei für Vorkonfigurierte Befehle für die HTL-Weiz
+ |   +-- main.sty       # Datei für Konfigurationen, Aktivierung/Deaktivierung vordefinierter Pakete
  +-- main.tex           # Hauptdatei zum Schreiben des Dokuments
  +-- references.bib     # Datei für Bibtex-Referenzen, wenn aktiviert
 ```
