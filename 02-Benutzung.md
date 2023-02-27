@@ -98,7 +98,7 @@ Die Vorlage verwendet eine gängige Ordnerstruktur, um auch größere Dokumente 
 LaTeX-Document/         
  +-- images/            # Ordner für Ihre Bilder, Grafiken, ...
  +-- out/               # Ordner für Temporär- und Protokolldateien
- |   +-- main.pdf       # Fertige PDF-Datei (auch im out Ordner gespeichert)
+ |   +-- main.pdf       # Fertige PDF-Datei (wird auch im out Ordner gespeichert)
  +-- scripts/           
  +-- src/               # Ordner für zusätzliche tex-Dateien für modulare Dokumente
  +-- styles/            # Ordner für Stil- und Konfigurationsdateien
