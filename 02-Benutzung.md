@@ -17,7 +17,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Spalten mit benutzerdefinierter Breite ausrichten](#spalten-mit-benutzerdefinierter-breite-ausrichten)
   * [Betitelte Umgebung](#betitelte-umgebung)
   * [Box mit verbleibender Seitengröße](#box-mit-verbleibender-seitengr%C3%B6%C3%9Fe)
-  * [Grauer Kasten](#grauer-kasten)
+  * [Graue Box](#graue-box)
 * [Vorkonfigurierte Skripte/Tasks](#vorkonfigurierte-skriptetasks)
 * [Empfohlene und vorkonfigurierte Pakete](#empfohlene-und-vorkonfigurierte-pakete)
   * [Literaturverwaltung](#literaturverwaltung)
@@ -297,7 +297,7 @@ Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwend
   \end{restofpage}
   ```
 
-## Grauer Kasten
+## Graue Box
 
 Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 
