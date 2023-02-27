@@ -1,4 +1,4 @@
-_Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Template](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) Repository, jedoch nur in englischer Sprache._
+_Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Template](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage) Repository._
 
 **Inhaltsverzeichnis**
 
