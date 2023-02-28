@@ -144,6 +144,7 @@ Weitere Informationen zu Hover- und Vorschaufunktionen finden Sie unter: https:/
 Sie können die Sprache des Dokuments sowie die Sprache der Rechtschreibprüfung ändern:
 
 **Rechtschreibprüfungssprache:** Ändern Sie in der Datei `.vscode/settings.json` die Eigenschaft `cSpell.language` in Ihren [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639-1)-Sprachcode:
+
 ```diff
 diff -u .vscode/settings.json
 @@ -3,4 +3,4 @@
@@ -153,6 +154,9 @@ diff -u .vscode/settings.json
 + 5     "cSpell.language": "de",
   6     "latex-workshop.latex.outDir": "%DIR%/out",
 ```
+
+Möglicherweise müssen Sie auch die zugehörige Spracherweiterung installieren. Führen Sie dazu Quick Open (<kbd>strg</kbd>+<kbd>P</kbd>) in VS Code aus, geben Sie den folgenden Befehl ein und ändern Sie ihn auf Ihre gewünscht Sprache ab: `ext install streetsidesoftware.code-spell-checker-german`
+
 <br />
 
 **Dokumentsprache:** Ändern Sie in der Datei `styles/main.sty` die Konfiguration `\usepackage[english]{babel}` auf Ihre Sprache:
