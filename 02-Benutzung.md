@@ -174,7 +174,7 @@ Verwenden Sie in mehrsprachigen Dokumenten einfach eine Liste der erforderlichen
 
 # Vorkonfigurierte Befehle und Umgebungen
 
-Die Vorlage enthält einige vorkonfigurierte LaTeX-Befehle und -Umgebungen, um gängige Szenarien zu vereinfachen. Einige weniger häufige sind standardmäßig nicht aktiviert. Um diese zu aktivieren, müssen Sie diese in der Datei `styles/commands.sty` auskommentieren. Verfügbare Befehle und Umgebungen sind zusammen mit der dazugehörigen Dokumentation unten aufgeführt:
+Die Vorlage enthält einige vorkonfigurierte LaTeX-Befehle und -Umgebungen, um gängige Szenarien zu vereinfachen. Einige weniger häufige sind standardmäßig nicht aktiviert. Um diese zu aktivieren, müssen Sie diese in der Datei `styles/commands.sty` auskommentieren. Möglicherweise müssen Sie auch erforderliche Pakete auskommentieren. Verfügbare Befehle und Umgebungen sind zusammen mit der dazugehörigen Dokumentation unten aufgeführt:
 
 ## Titel mit HTL-Weiz Logo
 
