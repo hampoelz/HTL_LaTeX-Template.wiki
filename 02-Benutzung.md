@@ -117,7 +117,7 @@ Das LaTeX-Dokument wird normalerweise durch Aufrufen des Befehls `Build LaTeX pr
 
 Der Status des aktuellen Builds wird durch eines der folgenden Abzeichen in der VS Code Statusleiste angezeigt:
 
-- `🗸`: Das Dokument wurde erfolgreich erstellt
+- `✓`: Das Dokument wurde erfolgreich erstellt
 - `↻ Build`: Der Build wird ausgeführt
 - `✗`: Der Build wurde mit einem Fehler beendet
 
