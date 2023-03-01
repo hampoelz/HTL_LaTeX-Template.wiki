@@ -337,7 +337,7 @@ Um die Bibliographieverwaltung mit bibtex zu aktivieren, müssen Sie den Abschni
 \addbibresource{references.bib}         % |
 ```
 
-Jetzt können Sie Ihre Quellen zur Datei `references.bib` hinzufügen. Die Datei enthält bereits Beispiele, wie man ein Buch oder einen Wikipedia-Artikel als Quelle hinzufügt.
+Jetzt können Sie Ihre Quellen zur Datei `references.bib` hinzufügen. Die Datei enthält bereits Beispiele, wie man ein Buch oder einen Wikipedia-Artikel als Quelle hinzufügt. Um ein Beispiel auszukommentieren, fügen Sie ein `@` am Anfang der Quelle ein.
 
 Um Ihnen den Einstieg zu erleichtern, sind hier ein paar nützliche Bibtex-Befehle aufgelistet:
 
