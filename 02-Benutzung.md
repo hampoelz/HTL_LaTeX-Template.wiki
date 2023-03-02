@@ -23,6 +23,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Literaturverwaltung](#literaturverwaltung)
   * [Code mit Syntaxhervorhebung einfügen](#code-mit-syntaxhervorhebung-einf%C3%BCgen)
   * [Markdown einfügen](#markdown-einf%C3%BCgen)
+* [Benutzerdefinierte Dokumentschriftart](benutzerdefinierte-dokumentschriftart)
 * [Aktualisieren](#aktualisieren)
 * [Git Versionsverlauf](#git-versionsverlauf)
 * [Automatische Veröffentlichung des Dokuments](#automatische-ver%C3%B6ffentlichung-des-dokuments)
@@ -415,6 +416,22 @@ Jetzt können Sie Teile Ihres LaTeX-Dokuments mit der Markupsprache Markdown sch
 ```
 
 Um externe Markdown-Dateien einzubinden, können Sie `\markdownInput{<Datei>}` verwenden.
+
+# Benutzerdefinierte Dokumentschriftart
+
+Um eine benutzerdefinierte Schriftart für Ihr Dokument festzulegen, müssen Sie die folgenden Dateien der Schriftart zum Ordner `fonts` hinzufügen:
+
+Erforderliche Schriftartendateien:
+- `SchriftartName-Bold.ttf`
+- `SchriftartName-BoldItalic.ttf`
+- `SchriftartName-Italic.ttf`
+- `SchriftartName-Regular.ttf`
+
+Optionale Schriftartendateien _(für Mono-Schrift)_:
+- `SchriftartNameMono-Regular.ttf`
+- `SchriftartNameMono-Bold.ttf`
+
+Um die Schriftart auf das Dokument anzuwenden, müssen Sie die Konfiguration unter dem Abschnitt "document fonts" in der Datei `styles/main.sty` ändern. Setzen Sie dazu `\setmainfont{}` und optional `\setmonofont{}` auf Ihren `SchriftartName`.
 
 # Aktualisieren
 
