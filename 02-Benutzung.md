@@ -461,7 +461,7 @@ Beispiel für die Zeitachse und Tabelle des Git-Änderungsverlaufs:
 
 <img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
 
-</br>
+<br />
 
 Um also einen neuen Eintrag in Ihrer Zeitleiste/Tabelle zu erstellen, müssen Sie einen Git-Commit erstellen. 
 
