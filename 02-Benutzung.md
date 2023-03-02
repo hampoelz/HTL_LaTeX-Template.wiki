@@ -461,6 +461,16 @@ Beispiel für die Zeitachse und Tabelle des Git-Änderungsverlaufs:
 
 <img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
 
+Um also einen neuen Eintrag in Ihrer Zeitleiste/Tabelle zu erstellen, müssen Sie einen Git-Commit erstellen. 
+
+Öffnen Sie dazu die Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>). Unter dem Abschnitt "Changes" bzw. "Änderungen" finden Sie eine Liste der geänderten Dateien seit Ihrem letzten Commit. Wenn Sie auf eine Datei klicken, sehen Sie die Änderungen, die Sie an der Datei vorgenommen haben. 
+
+Bewegen Sie nun den Mauszeiger über eine geänderte Datei in der Liste und klicken Sie auf das `+`-Symbol, um sie zum Commit hinzuzufügen. _(auch stagen genannt)_ Um alle geänderten Dateien hinzuzufügen _(stagen)_, bewegen Sie den Mauszeiger über den Bereichs-Titel "Änderungen" und klicken Sie auf das `+`-Symbol.
+
+Wenn Sie die gewünschten Dateien/Änderungen gestaged haben, geben Sie einfach eine Nachricht mit einer Beschreibung der Änderungen in das obere Textfeld ein. Diese Nachricht wird zu Ihrer Zeitleiste/Tabelle hinzugefügt. Klicken Sie abschließend auf den "Commit"-Button, um den Commit abzuschließen.
+
+Unter dem Abschnitt "Commits" finden Sie alle Commits des Dokuments mit zusätzlichen Informationen und Aktionen.
+
 # Automatische Veröffentlichung des Dokuments
 
 Diese Vorlage enthält einen vorkonfigurierten GitHub-Workflow, der Ihr Dokument erstellt und veröffentlicht, wenn sich das Dokument in einem Branch mit dem Namen `main` befindet. Standardmäßig ist der Veröffentlichungs-Teil deaktiviert.
