@@ -461,6 +461,8 @@ Beispiel für die Zeitachse und Tabelle des Git-Änderungsverlaufs:
 
 <img src="https://user-images.githubusercontent.com/28979769/185666600-d7de15ac-d80f-48d8-8345-83ec0f1bc8d7.png" alt="table" width="600" />
 
+</br>
+
 Um also einen neuen Eintrag in Ihrer Zeitleiste/Tabelle zu erstellen, müssen Sie einen Git-Commit erstellen. 
 
 Öffnen Sie dazu die Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>). Unter dem Abschnitt "Changes" bzw. "Änderungen" finden Sie eine Liste der geänderten Dateien seit Ihrem letzten Commit. Wenn Sie auf eine Datei klicken, sehen Sie die Änderungen, die Sie an der Datei vorgenommen haben. 
