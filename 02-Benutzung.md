@@ -474,6 +474,10 @@ Wenn Sie die gewünschten Dateien/Änderungen gestaged haben, geben Sie einfach 
 
 Unter dem Abschnitt "Commits" finden Sie alle Commits des Dokuments mit zusätzlichen Informationen und Aktionen.
 
+Nützliche Links:
+- VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
+- Git Book: https://git-scm.com/book/de/
+
 # Automatische Veröffentlichung des Dokuments
 
 Diese Vorlage enthält einen vorkonfigurierten GitHub-Workflow, der Ihr Dokument erstellt und veröffentlicht, wenn sich das Dokument in einem Branch mit dem Namen `main` befindet. Standardmäßig ist der Veröffentlichungs-Teil deaktiviert.
