@@ -468,7 +468,7 @@ Um also einen neuen Eintrag in Ihrer Zeitleiste/Tabelle zu erstellen, müssen Si
 
 Öffnen Sie dazu die Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>). Unter dem ersten Abschnitt "Changes" bzw. "Änderungen" finden Sie eine Liste der geänderten Dateien seit Ihrem letzten Commit. Wenn Sie auf eine Datei klicken, sehen Sie die Änderungen, die Sie an der Datei vorgenommen haben. 
 
-Bewegen Sie nun den Mauszeiger über eine geänderte Datei in der Liste und klicken Sie auf das `+`-Symbol, um sie zum Commit hinzuzufügen. _(auch stagen genannt)_ Um alle geänderten Dateien hinzuzufügen _(stagen)_, bewegen Sie den Mauszeiger über den Bereichs-Titel "Änderungen" und klicken Sie auf das `+`-Symbol.
+Bewegen Sie nun den Mauszeiger über eine geänderte Datei in der Liste und klicken Sie auf das `+`-Symbol, um sie zum Commit hinzuzufügen. _(auch stagen genannt)_ Um alle geänderten Dateien hinzuzufügen _(stagen)_, bewegen Sie den Mauszeiger über den Bereichs-Titel "Changes" bzw. "Änderungen" und klicken Sie auf das `+`-Symbol.
 
 Wenn Sie die gewünschten Dateien/Änderungen gestaged haben, geben Sie einfach eine Nachricht mit einer Beschreibung der Änderungen in das obere Textfeld ein. Diese Nachricht wird zu Ihrer Zeitleiste/Tabelle hinzugefügt. Klicken Sie abschließend auf den "Commit"-Button, um den Commit abzuschließen.
 
