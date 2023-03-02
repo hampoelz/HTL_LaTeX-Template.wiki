@@ -476,7 +476,7 @@ Unter dem Abschnitt "Commits" finden Sie alle Commits des Dokuments mit zusätzl
 
 Nützliche Links:
 - VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
-- Git Book: https://git-scm.com/book/de/
+- Git Handbuch: https://git-scm.com/book/de/
 
 # Automatische Veröffentlichung des Dokuments
 
