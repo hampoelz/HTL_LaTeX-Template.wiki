@@ -23,7 +23,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Literaturverwaltung](#literaturverwaltung)
   * [Code mit Syntaxhervorhebung einfügen](#code-mit-syntaxhervorhebung-einf%C3%BCgen)
   * [Markdown einfügen](#markdown-einf%C3%BCgen)
-* [Benutzerdefinierte Dokumentschriftart](benutzerdefinierte-dokumentschriftart)
+* [Benutzerdefinierte Dokumentschriftart](#benutzerdefinierte-dokumentschriftart)
 * [Aktualisieren](#aktualisieren)
 * [Git Versionsverlauf](#git-versionsverlauf)
 * [Automatische Veröffentlichung des Dokuments](#automatische-ver%C3%B6ffentlichung-des-dokuments)
