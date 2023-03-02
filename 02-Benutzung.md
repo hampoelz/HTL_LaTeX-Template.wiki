@@ -27,6 +27,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 * [Aktualisieren](#aktualisieren)
 * [Git Versionsverlauf](#git-versionsverlauf)
 * [Automatische Veröffentlichung des Dokuments](#automatische-ver%C3%B6ffentlichung-des-dokuments)
+* [FAQ](#faq)
 
 # Grundlagen
 
@@ -502,3 +503,7 @@ Diese Vorlage enthält einen vorkonfigurierten GitHub-Workflow, der Ihr Dokument
 Um diesen zu aktivieren, verwenden Sie git, um einn neuen Tag mit dem Namen `build` zu erstellen.
 
 Wenn Sie mit der Git-CLI nicht vertraut sind, können Sie auch ein neues Release in Ihrem Github-Repository erstellen und es mit `build` taggen.
+
+# FAQ
+
+_Dokumentation bald verfügbar!_
