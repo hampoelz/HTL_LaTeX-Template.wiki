@@ -433,7 +433,7 @@ Wenn es Konflikte gibt, die nicht automatisch gelöst werden können, fordert da
 
 Konflikte können über Git-Befehlszeilentools oder über den VS Code Zusammenführungseditor _(Merge-Editor)_ gelöst werden.
 
-In Konflikt stehende Dateien werden in der Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>) unter dem Abschnitt "Änderungen zusammenführen" aufgelistet. Ein Klick auf einen Eintrag öffnet den Merge-Editor. Nachdem die Konflikte gelöst wurden, kann die Zusammenführung im Editor mit dem "Zusammenführen abschließen"-Button akzeptiert werden, oder die Änderungen werden in der Versionskontrollansicht gestaged.
+In Konflikt stehende Dateien werden in der Versionskontrollansicht (<kbd>strg</kbd>+<kbd>shift</kbd>+<kbd>G</kbd> <kbd>G</kbd>) unter dem Abschnitt "Merge Changes" bzw. "Änderungen zusammenführen" aufgelistet. Ein Klick auf einen Eintrag öffnet den Merge-Editor. Nachdem die Konflikte gelöst wurden, kann die Zusammenführung im Editor mit dem "Accept Merge"- bzw. "Zusammenführen abschließen"-Button akzeptiert werden, oder die Änderungen werden in der Versionskontrollansicht gestaged.
 
 Um das Update abzuschließen, muss der Task `update template` erneut mit der Option `run or continue` ausgeführt werden.
 
