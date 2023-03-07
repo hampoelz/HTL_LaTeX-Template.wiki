@@ -24,6 +24,8 @@ cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com
 > 
 > Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocument` am Anfang des Befehls durch den gewünschten Namen.
 
+> _Wenn die Kompilierung des Dokuments nach erfolgreicher Installation nicht möglich ist, versuchen Sie, VS Code neu zu starten._
+
 _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage._
 
 ## Manuelle Einrichtung (Windows)
