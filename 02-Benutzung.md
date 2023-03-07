@@ -224,6 +224,25 @@ Daraus ergeben sich folgende Befehlskombinationen:
 - `\tsizehuge{<Text>}`
 - `\tsizeHuge{<Text>}`
 
+## Unnumerierte Abschnitte
+
+Erstellen Sie einen Abschnitt, der keine Nummerierung aufweist.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\unnumbered<section>{<Title>}`
+
+Verfügbare Abschnitte: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
+
+Daraus ergeben sich folgende Befehlskombinationen:
+
+- `\unnumberedPart{<Title>}`
+- `\unnumberedSection{<Title>}`
+- `\unnumberedSubsection{<Title>}`
+- `\unnumberedSubsubsection{<Title>}`
+- `\unnumberedParagraph{<Title>}`
+- `\unnumberedSubparagraph{<Title>}`
+
 ## Zentrierter Titel mit Inhaltsverzeichnis
 
 Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beides vertikal auf der Seite mit einem leichten Versatz.
