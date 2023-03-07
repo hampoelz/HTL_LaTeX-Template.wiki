@@ -12,6 +12,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Titel mit HTL-Weiz Logo](#titel-mit-htl-weiz-logo)
   * [HTL-Weiz Kopfzeile](#htl-weiz-kopfzeile)
   * [Benutzerdefinierte Textgröße](#benutzerdefinierte-textgr%C3%B6%C3%9Fe)
+  * [Unnumerierte Abschnitte](#unnumerierte-abschnitte)
   * [Zentrierter Titel mit Inhaltsverzeichnis](#zentrierter-titel-mit-inhaltsverzeichnis)
   * [Hervorheben von Text](#hervorheben-von-text)
   * [Spalten mit benutzerdefinierter Breite ausrichten](#spalten-mit-benutzerdefinierter-breite-ausrichten)
