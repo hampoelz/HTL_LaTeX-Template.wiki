@@ -11,6 +11,8 @@
 
 Dieses Projekt enthält ein Skript, das beim ersten Start die gesamte erforderliche Software installiert und konfiguriert sowie Ihr Dokument basierend auf dieser Vorlage erstellt.
 
+_Je nachdem, welche Programme Sie bereits installiert haben, können bis zu ~5 GB heruntergeladen und installiert werden._
+
 Das Skript kann mehrere Male ausgeführt werden, um weitere Dokumente einzurichten.
 
 1. Navigieren Sie zu dem Ordner, in dem Sie ein neues Dokument erstellen möchten
@@ -20,9 +22,7 @@ Das Skript kann mehrere Male ausgeführt werden, um weitere Dokumente einzuricht
 cmd /v /c "set "NAME=LaTeXDocument" && curl -s https://raw.githubusercontent.com/hampoelz/HTL_LaTeX-Template/main/scripts/install.bat -o "!NAME!.bat" && ".\!NAME!.bat""
 ```
 
-> ℹ️ Hinweis
-> 
-> Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocument` am Anfang des Befehls durch den gewünschten Namen.
+Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocument` am Anfang des Befehls durch den gewünschten Namen.
 
 > _Wenn die Kompilierung des Dokuments nach erfolgreicher Installation nicht möglich ist, versuchen Sie, VS Code neu zu starten._
 
