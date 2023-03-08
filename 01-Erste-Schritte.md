@@ -28,8 +28,6 @@ Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocume
 > - _Die Installation bleibt bei einem Texlive-Paket stecken: Versuchen Sie, die <kbd>Enter</kbd> Taste zu drücken._
 > - _Die Dokumentkompilierung ist nach erfolgreicher Installation nicht möglich: Versuchen Sie, VS Code neu zu starten._
 
-> _Wenn die Kompilierung des Dokuments nach erfolgreicher Installation nicht möglich ist, versuchen Sie, VS Code neu zu starten._
-
 _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage._
 
 ## Manuelle Einrichtung (Windows)
