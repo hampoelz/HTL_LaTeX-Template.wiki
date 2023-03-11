@@ -13,6 +13,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [HTL-Weiz Kopfzeile](#htl-weiz-kopfzeile)
   * [Benutzerdefinierte Textgröße](#benutzerdefinierte-textgr%C3%B6%C3%9Fe)
   * [Unnumerierte Abschnitte](#unnumerierte-abschnitte)
+  * [Abschnitts Titelseite / Großer Abschnitt](#abschnitts-titelseite--großer-abschnitt)
   * [Zentrierter Titel mit Inhaltsverzeichnis](#zentrierter-titel-mit-inhaltsverzeichnis)
   * [Hervorheben von Text](#hervorheben-von-text)
   * [Spalten mit benutzerdefinierter Breite ausrichten](#spalten-mit-benutzerdefinierter-breite-ausrichten)
@@ -192,7 +193,7 @@ Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
 
 - **Standardmäßig aktiviert:** Ja
 - **Erforderliche Pakete:** keine
-- **Verwendung:** `\htltitle{<Title>}`
+- **Verwendung:** `\htltitle{<Titel>}`
 
 ## HTL-Weiz Kopfzeile
 
@@ -231,18 +232,26 @@ Erstellen Sie einen Abschnitt, der keine Nummerierung aufweist.
 
 - **Standardmäßig aktiviert:** Ja
 - **Erforderliche Pakete:** keine
-- **Verwendung:** `\unnumbered<section>{<Title>}`
+- **Verwendung:** `\unnumbered<section>{<Titel>}`
 
 Verfügbare Abschnitte: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
 
 Daraus ergeben sich folgende Befehlskombinationen:
 
-- `\unnumberedPart{<Title>}`
-- `\unnumberedSection{<Title>}`
-- `\unnumberedSubsection{<Title>}`
-- `\unnumberedSubsubsection{<Title>}`
-- `\unnumberedParagraph{<Title>}`
-- `\unnumberedSubparagraph{<Title>}`
+- `\unnumberedPart{<Titel>}`
+- `\unnumberedSection{<Titel>}`
+- `\unnumberedSubsection{<Titel>}`
+- `\unnumberedSubsubsection{<Titel>}`
+- `\unnumberedParagraph{<Titel>}`
+- `\unnumberedSubparagraph{<Titel>}`
+
+## Abschnitts Titelseite / Großer Abschnitt
+
+Erstellen Sie einen neuen "großen" Abschnitt, in dem der Titel und die Kapitelnummer eine ganze Seite einnehmen. Optional können Sie den Abschnitt auch direkt beschriften, um später auf ihn zu verweisen.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\bigsection[<Section Label>]{<Section Titel>}`
 
 ## Zentrierter Titel mit Inhaltsverzeichnis
 
@@ -287,7 +296,7 @@ Rücken Sie den Inhalt der Umgebung um die Länge eines bestimmten Titels ein.
 - **Benötigte Pakete:** `enumitem`
 - **Verwendung**:
   ```latex
-  \begin{titled}{<Title>}
+  \begin{titled}{<Titel>}
     ...
   \end{titled}
   ```
