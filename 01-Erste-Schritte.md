@@ -42,7 +42,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
 
-> **Es wird nicht empfohlen, MikTeX zu verwenden!
+> **Es wird nicht empfohlen, MikTeX zu verwenden!**
 
 Nachdem alles installiert wurde, erstellen Sie Ihr Dokument mit dieser Vorlage:
 
