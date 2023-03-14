@@ -124,7 +124,7 @@ Um solche Probleme zu vermeiden, wird empfohlen, Ihren Haupt-Branch zu schützen
 1. Öffnen Sie die Seite `Settings`->`Branches` des Github-Repositorys Ihrer Vorlage
 2. Fügen Sie eine neue Regel für Ihren Haupt-Branch hinzu und aktivieren Sie die folgenden Optionen:
    * [x] Require a pull request before merging
-   * [x] Require status checks to pass before merging
+   * [x] Require status checks to pass before merging _(wählen Sie zusätzlich den status check `Build` aus)_
      * [x] Require branches to be up to date before merging
    * [x] Do not allow bypassing the above settings
 
