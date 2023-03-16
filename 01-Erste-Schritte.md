@@ -36,13 +36,12 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 
 - [git](https://gitforwindows.org/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/) _(zum Beispiel [strawberry-perl](https://strawberryperl.com/))_
 - eine TeX-Distribution _(zum Beispiel [miktex](https://miktex.org/) oder [texlive](https://www.tug.org/texlive/))_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
 
-> **Es wird nicht empfohlen, MikTeX zu verwenden!**
+> **Es wird nicht empfohlen, MikTeX zu verwenden!** Wenn Sie MikTeX trotzdem benutzen wollen, stellen Sie sicher, dass Sie eine [Perl](https://www.perl.org/)-Distribution _(zum Beispiel [strawberry-perl](https://strawberryperl.com/))_ auf Ihrem System installiert haben
 
 Nachdem alles installiert wurde, erstellen Sie Ihr Dokument mit dieser Vorlage:
 
@@ -66,7 +65,6 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02
 
 - [git](https://git-scm.com/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
 
