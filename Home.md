@@ -39,5 +39,3 @@
 # Beispiele
 
 * https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft
-* https://github.com/hampoelz/HTL_Energieversorgung
-* https://github.com/hampoelz/HTL_Lastenlift
