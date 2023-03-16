@@ -38,4 +38,4 @@
 
 # Beispiele
 
-* https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft
+* [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf) bzw.  https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft
