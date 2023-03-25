@@ -4,6 +4,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 
 * [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
+* [Öffnen des Dokuments](#öffnen-des-dokuments)
 * [Erstellen des Dokuments](#erstellen-des-dokuments)
 * [Dokumentvorschau](#dokumentvorschau)
 * [Hovering- und Vorschaufunktionen](#hovering--und-vorschaufunktionen)
@@ -36,54 +37,59 @@ Um die Dokumentation dieser Vorlage zu verstehen und die bereitgestellten Funkti
 
 Um Ihnen den Einstieg in LaTeX zu erleichtern, finden Sie hier eine Sammlung von nützlichen Links:
 
-* Getting Started
-  * [Basics](https://en.wikibooks.org/wiki/LaTeX/Basics)
-  * [Modular Documents](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents)
-  * [FAQ](https://en.wikibooks.org/wiki/LaTeX/FAQ)
-  * [How to get help](https://en.wikibooks.org/wiki/LaTeX/How_to_get_help)
+<details>
+  <summary>Erweitern, um die Sammlung zu sehen</summary>
 
-* Common Elements
-  * [Document Structure](https://en.wikibooks.org/wiki/LaTeX/Document_Structure)
-  * [Text Formatting](https://en.wikibooks.org/wiki/LaTeX/Text_Formatting)
-  * [Paragraph Formatting](https://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)
-  * [Colors](https://en.wikibooks.org/wiki/LaTeX/Colors)
-  * [Fonts](https://en.wikibooks.org/wiki/LaTeX/Fonts)
-  * [List Structures](https://en.wikibooks.org/wiki/LaTeX/List_Structures)
-  * [Special Characters](https://en.wikibooks.org/wiki/LaTeX/Special_Characters)
-  * [Internationalization](https://en.wikibooks.org/wiki/LaTeX/Internationalization)
-  * [Rotations](https://en.wikibooks.org/wiki/LaTeX/Rotations)
-  * [Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
-  * [Title creation](https://en.wikibooks.org/wiki/LaTeX/Title_Creation)
-  * [Page Layout](https://en.wikibooks.org/wiki/LaTeX/Page_Layout)
-  * [Customizing Page Headers and Footers‎](https://en.wikibooks.org/wiki/LaTeX/Customizing_Page_Headers_and_Footers)
-  * [Importing Graphics](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics)
-  * [Floats, Figures and Captions](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
-  * [Footnotes and Margin Notes](https://en.wikibooks.org/wiki/LaTeX/Footnotes_and_Margin_Notes)
-  * [Hyperlinks](https://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
-  * [Labels and Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
-  * [Initials](https://en.wikibooks.org/wiki/LaTeX/Initials)
+  * Getting Started
+    * [Basics](https://en.wikibooks.org/wiki/LaTeX/Basics)
+    * [Modular Documents](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents)
+    * [FAQ](https://en.wikibooks.org/wiki/LaTeX/FAQ)
+    * [How to get help](https://en.wikibooks.org/wiki/LaTeX/How_to_get_help)
 
-* Mechanics
-  * [Errors and Warnings](https://en.wikibooks.org/wiki/LaTeX/Errors_and_Warnings)
-  * [Lengths](https://en.wikibooks.org/wiki/LaTeX/Lengths)
-  * [Counters](https://en.wikibooks.org/wiki/LaTeX/Counters)
-  * [Boxes](https://en.wikibooks.org/wiki/LaTeX/Boxes)
-  * [Rules and Struts](https://en.wikibooks.org/wiki/LaTeX/Rules_and_Struts)
+  * Common Elements
+    * [Document Structure](https://en.wikibooks.org/wiki/LaTeX/Document_Structure)
+    * [Text Formatting](https://en.wikibooks.org/wiki/LaTeX/Text_Formatting)
+    * [Paragraph Formatting](https://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)
+    * [Colors](https://en.wikibooks.org/wiki/LaTeX/Colors)
+    * [Fonts](https://en.wikibooks.org/wiki/LaTeX/Fonts)
+    * [List Structures](https://en.wikibooks.org/wiki/LaTeX/List_Structures)
+    * [Special Characters](https://en.wikibooks.org/wiki/LaTeX/Special_Characters)
+    * [Internationalization](https://en.wikibooks.org/wiki/LaTeX/Internationalization)
+    * [Rotations](https://en.wikibooks.org/wiki/LaTeX/Rotations)
+    * [Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
+    * [Title creation](https://en.wikibooks.org/wiki/LaTeX/Title_Creation)
+    * [Page Layout](https://en.wikibooks.org/wiki/LaTeX/Page_Layout)
+    * [Customizing Page Headers and Footers‎](https://en.wikibooks.org/wiki/LaTeX/Customizing_Page_Headers_and_Footers)
+    * [Importing Graphics](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics)
+    * [Floats, Figures and Captions](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
+    * [Footnotes and Margin Notes](https://en.wikibooks.org/wiki/LaTeX/Footnotes_and_Margin_Notes)
+    * [Hyperlinks](https://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
+    * [Labels and Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
+    * [Initials](https://en.wikibooks.org/wiki/LaTeX/Initials)
 
-* Technical Text
-  * [Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
-  * [Advanced Mathematics](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics)
-  * [Theorems](https://en.wikibooks.org/wiki/LaTeX/Theorems)
-  * [Chemical Graphics](https://en.wikibooks.org/wiki/LaTeX/Chemical_Graphics)
-  * [Algorithms](https://en.wikibooks.org/wiki/LaTeX/Algorithms)
-  * [Source Code Listings](https://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
-  * [Linguistics](https://en.wikibooks.org/wiki/LaTeX/Linguistics)
+  * Mechanics
+    * [Errors and Warnings](https://en.wikibooks.org/wiki/LaTeX/Errors_and_Warnings)
+    * [Lengths](https://en.wikibooks.org/wiki/LaTeX/Lengths)
+    * [Counters](https://en.wikibooks.org/wiki/LaTeX/Counters)
+    * [Boxes](https://en.wikibooks.org/wiki/LaTeX/Boxes)
+    * [Rules and Struts](https://en.wikibooks.org/wiki/LaTeX/Rules_and_Struts)
 
-* Special Pages
-  * [Indexing](https://en.wikibooks.org/wiki/LaTeX/Indexing)
-  * [Glossary](https://en.wikibooks.org/wiki/LaTeX/Glossary)
-  * [Bibliography Management](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
-  * [More Bibliographies](https://en.wikibooks.org/wiki/LaTeX/More_Bibliographies)
+  * Technical Text
+    * [Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+    * [Advanced Mathematics](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics)
+    * [Theorems](https://en.wikibooks.org/wiki/LaTeX/Theorems)
+    * [Chemical Graphics](https://en.wikibooks.org/wiki/LaTeX/Chemical_Graphics)
+    * [Algorithms](https://en.wikibooks.org/wiki/LaTeX/Algorithms)
+    * [Source Code Listings](https://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
+    * [Linguistics](https://en.wikibooks.org/wiki/LaTeX/Linguistics)
+
+  * Special Pages
+    * [Indexing](https://en.wikibooks.org/wiki/LaTeX/Indexing)
+    * [Glossary](https://en.wikibooks.org/wiki/LaTeX/Glossary)
+    * [Bibliography Management](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
+    * [More Bibliographies](https://en.wikibooks.org/wiki/LaTeX/More_Bibliographies)
+
+</details>
 
 # Projektordnerstruktur
 
@@ -105,6 +111,10 @@ LaTeX-Document/
  +-- main.tex           # Hauptdatei zum Schreiben des Dokuments
  +-- references.bib     # Datei für Bibtex-Referenzen, wenn aktiviert
 ```
+
+# Öffnen des Dokuments
+
+Um das Dokument zur Bearbeitung zu öffnen, müssen Sie den Ordner, der die Dokumentdateien enthält, über VS Code öffnen. Eine Möglichkeit wäre, VS Code zu starten und unter dem Menüpunkt `Datei` den Eintrag `Ordner Öffnen` auszuwählen.
 
 # Erstellen des Dokuments
 
@@ -483,6 +493,8 @@ Nützliche Links:
 - VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
 - VS Code Zusammenführungseditor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - Git Mergetool: https://git-scm.com/docs/git-mergetool
+
+Wenn Sie Ihr Dokument in einem Github-Repository verwalten, wird jeden Tag automatisch ein Workflow namens "Automated Update" gestartet. Diese Aktion erstellt einen Pull-Request, wenn eine Aktualisierung erfolgt. (sofern keine Merge-Konflikte bestehen). Wenn der Workflow fehlschlägt, wird empfohlen, die Aktualisierung manuell über den oben beschriebenen Aktualisierungs-Task durchzuführen.
 
 # Git Versionsverlauf
 
