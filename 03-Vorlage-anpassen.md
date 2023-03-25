@@ -142,3 +142,5 @@ Um nicht versehentlich eine andere Zusammenführungsoption zu verwenden, können
    * [x] Allow squash merging
      * Default to pull request title and commit details
    * [ ] Allow rebase merging
+
+Wenn Sie Ihre Vorlage aktualisieren, stellen Sie sicher, dass Sie die SHAs der übernommenen Commits nicht aus der Commit-Nachricht entfernen! Dies würde dazu führen, dass der Updater nicht wie vorgesehen funktioniert.
