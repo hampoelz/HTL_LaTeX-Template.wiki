@@ -263,6 +263,8 @@ Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beid
 - **Erforderliche Pakete:** keine
 - **Verwendung:** `\maketitletoc`
 
+Dies ist für kleine Inhaltsverzeichnisse praktisch, da es das Aussehen verbessert. Bei Inhaltsverzeichnissen, die größer als eine Seite sind, kann dieser Befehl zu einem unerwünschten Aussehen führen.
+
 ## Hervorheben von Text
 
 Hinterlegen Sie Text mit einer gelben Farbe.
@@ -420,6 +422,8 @@ Um Quellcode aus einer Datei zu importieren, können Sie `\inputminted{<Syntax>}
 > Daher muss Python auf Ihrem System installiert sein. Sie können es von der [Python-Website](https://www.python.org/downloads/) herunterladen oder den Paketmanager Ihres Betriebssystems verwenden.
 >
 > Manche Python-Distributionen enthalten Pygments nicht _(siehe einige der Optionen unter "Alternative Implementations" auf der Python-Site)_. Daher müssen Sie Pygments möglicherweise manuell mit pip installieren: `pip install Pygments`.
+>
+> Sie können überprüfen, ob Pygments auf Ihrem System installiert ist, indem Sie den Befehl `pygmentize --help` in einem Konsolenfenster ausführen.
 
 ## Markdown einfügen
 
