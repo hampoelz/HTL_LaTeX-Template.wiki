@@ -385,8 +385,8 @@ Um Ihnen den Einstieg zu erleichtern, sind hier ein paar nützliche Bibtex-Befeh
 - `\nocite{*}`: Nehmen Sie beim Erstellen des Literaturverzeichnisses alle Einträge aus der Datenbank auf, unabhängig davon, ob sie referenziert sind oder nicht.
 
 Nützliche Links:
-- Bibtex-Wiki: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
-- Verwendung von Bibtex: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
+- Dokumentation: http://mirrors.ctan.org/biblio/bibtex/base/btxdoc.pdf
+- Wikibook: https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX
 
 ## Code mit Syntaxhervorhebung einfügen
 
