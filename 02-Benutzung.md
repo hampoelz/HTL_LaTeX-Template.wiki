@@ -253,7 +253,7 @@ Erstellen Sie einen neuen "großen" Abschnitt, in dem der Titel und die Kapiteln
 
 - **Standardmäßig aktiviert:** Ja
 - **Erforderliche Pakete:** keine
-- **Verwendung:** `\bigsection[<Section Label>]{<Section Titel>}`
+- **Verwendung:** `\bigsection[<Abschnitts Label>]{<Abschnitts Titel>}`
 
 ## Zentrierter Titel mit Inhaltsverzeichnis
 
@@ -281,16 +281,16 @@ Fügen Sie rechtsbündige, zentrierte und linksbündige Tabellenspalten mit benu
 - **Erforderliche Pakete:** `array`
 - **Verwendung**:
   ```latex
-  \begin{tabular}{ L{<width>} C{<width>} R{<width>} }
+  \begin{tabular}{ L{<Breite>} C{<Breite>} R{<Breite>} }
     ...
   \end{tabular}
   ```
 
 Verfügbare Spaltentypen:
 
-- `L{<width>}` _(linksbündige Spalte mit benutzerdefinierter Breite)_
-- `C{<width>}` _(mittig ausgerichtete Spalte mit benutzerdefinierter Breite)_
-- `R{<width>}` _(rechtsbündige Spalte mit benutzerdefinierter Breite)_
+- `L{<Breite>}` _(linksbündige Spalte mit benutzerdefinierter Breite)_
+- `C{<Breite>}` _(mittig ausgerichtete Spalte mit benutzerdefinierter Breite)_
+- `R{<Breite>}` _(rechtsbündige Spalte mit benutzerdefinierter Breite)_
 
 ## Betitelte Umgebung
 
@@ -328,7 +328,7 @@ Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwend
 - **Benötigte Pakete:** `tcolorbox`
 - **Verwendung**:
   ```latex
-  \begin{restofpage}[<options>]
+  \begin{restofpage}[<Optionen>]
     ...
   \end{restofpage}
   ```
