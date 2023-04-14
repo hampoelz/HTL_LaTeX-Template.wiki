@@ -42,9 +42,23 @@
 
 # Beispiele
 
+* HTL_Lastenlift
 * [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
+* HTL_Emily_Telemetry
 
 _Weitere Beispiele sind bald verfügbar._
+
+Die folgenden Beispiele wurden mit anderen Vorlagen erstellt, basieren aber auf diesem Projekt:
+
+* **Mit [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template):**
+  - [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)_, source code: [hampoelz/HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template)_
+
+* **Mit [HTL_Labor-Template](https://github.com/hampoelz/HTL_Labor-Template):**
+  - [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf)_, source code: [hampoelz/HTL_Labor-Template/tests/](https://github.com/hampoelz/HTL_Labor-Template/tree/main/tests)_
+  - HTL_Labor_AktiveFilter
+  - HTL_Labor_StromquelleNIV
+  - HTL_Labor_Spannungsstabilisierung
+  - HTL_FilterAnalyse
 
 ---
 
