@@ -498,7 +498,7 @@ Nützliche Links:
 - VS Code Zusammenführungseditor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - Git Mergetool: https://git-scm.com/docs/git-mergetool
 
-Wenn Sie Ihr Dokument in einem Github-Repository verwalten, wird jeden Tag automatisch ein Workflow namens "Automated Update" gestartet. Diese Aktion erstellt einen Pull-Request, wenn eine Aktualisierung erfolgt. (sofern keine Merge-Konflikte bestehen). Wenn der Workflow fehlschlägt, wird empfohlen, die Aktualisierung manuell über den oben beschriebenen Aktualisierungs-Task durchzuführen.
+Wenn Sie Ihr Dokument in einem Github-Repository verwalten, wird jeden Tag automatisch ein Workflow namens "Automated Update" gestartet. Diese Aktion erstellt einen Pull-Request, wenn eine Aktualisierung erfolgt. (sofern keine Merge-Konflikte bestehen). Um dies zu aktivieren, müssen Sie in Ihren Repository-Einstellungen unter " Actions" > "General" die entsprechenden Berechtigungen aktivieren, damit der Workflow automatisch einen Pull Request erstellen kann. Wenn der Workflow fehlschlägt, wird empfohlen, die Aktualisierung manuell über den oben beschriebenen Aktualisierungs-Task durchzuführen.
 
 # Git Versionsverlauf
 
