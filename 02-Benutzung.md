@@ -29,7 +29,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 * [Benutzerdefinierte Dokumentschriftart](#benutzerdefinierte-dokumentschriftart)
 * [Aktualisieren](#aktualisieren)
 * [Git Versionsverlauf](#git-versionsverlauf)
-* [Automatische Veröffentlichung des Dokuments](#automatische-veröffentlichung-des-dokuments)
+* [GitHub Workflows](#gitHub-workflows)
 
 # Grundlagen
 
@@ -498,8 +498,6 @@ Nützliche Links:
 - VS Code Zusammenführungseditor: https://code.visualstudio.com/updates/v1_69#_3-way-merge-editor
 - Git Mergetool: https://git-scm.com/docs/git-mergetool
 
-Wenn Sie Ihr Dokument in einem Github-Repository verwalten, wird jeden Tag automatisch ein Workflow namens "Automated Update" gestartet. Diese Aktion erstellt einen Pull-Request, wenn eine Aktualisierung erfolgt. (sofern keine Merge-Konflikte bestehen). Um dies zu aktivieren, müssen Sie in Ihren Repository-Einstellungen unter " Actions" > "General" die entsprechenden Berechtigungen aktivieren, damit der Workflow automatisch einen Pull Request erstellen kann. Wenn der Workflow fehlschlägt, wird empfohlen, die Aktualisierung manuell über den oben beschriebenen Aktualisierungs-Task durchzuführen.
-
 # Git Versionsverlauf
 
 Die Vorlage enthält eine vorkonfigurierte Zeitleiste und eine Tabelle, die den Git-Änderungsverlauf des Projekts innerhalb des Dokuments visualisieren können.
@@ -536,10 +534,6 @@ Nützliche Links:
 - VS Code Quellcodeverwaltung: https://code.visualstudio.com/docs/sourcecontrol/overview
 - Git Handbuch: https://git-scm.com/book/de/
 
-# Automatische Veröffentlichung des Dokuments
+# GitHub Workflows
 
-Diese Vorlage enthält einen vorkonfigurierten GitHub-Workflow, der Ihr Dokument erstellt und veröffentlicht, wenn sich das Dokument in einem Branch mit dem Namen `main` befindet. Standardmäßig ist der Veröffentlichungs-Teil deaktiviert.
-
-Um diesen zu aktivieren, verwenden Sie git, um einn neuen Tag mit dem Namen `build` zu erstellen.
-
-Wenn Sie mit der Git-CLI nicht vertraut sind, können Sie auch ein neues Release in Ihrem Github-Repository erstellen und es mit `build` taggen.
+Informationen über die vorkonfigurierten GitHub Workflows finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#github-workflows](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#github-workflows).
