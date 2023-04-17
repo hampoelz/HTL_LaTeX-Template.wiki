@@ -46,8 +46,6 @@
 * [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
 * HTL_Emily_Telemetry
 
-_Weitere Beispiele sind bald verfügbar._
-
 Die folgenden Beispiele wurden mit anderen Vorlagen erstellt, basieren aber auf diesem Projekt:
 
 * **Mit [HTL_Thesis-Template](https://github.com/hampoelz/HTL_Thesis-Template/wiki):**
