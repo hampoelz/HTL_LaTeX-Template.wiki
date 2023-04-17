@@ -42,7 +42,7 @@
 
 # Beispiele
 
-* HTL_Lastenlift
+* - [HTL_Lastenlift](https://github.com/hampoelz/HTL_Lastenlift/releases/download/build/HTL_Lastenlift.pdf)_, source code: [hampoelz/HTL_Lastenlift](https://github.com/hampoelz/HTL_Lastenlift)_
 * [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)_
 * HTL_Emily_Telemetry
 
