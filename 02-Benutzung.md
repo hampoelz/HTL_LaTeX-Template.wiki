@@ -536,4 +536,4 @@ Nützliche Links:
 
 # GitHub Workflows
 
-Informationen über die vorkonfigurierten GitHub Workflows finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#github-workflows](https://github.com/hampoelz/LaTeX-Template/wiki/03-Customize-template#github-workflows).
+Informationen über die vorkonfigurierten GitHub Workflows finden Sie im originalen `hampoelz/LaTeX-Template` Repository unter [wiki/03-Customize-template#github-workflows](https://github.com/hampoelz/LaTeX-Template/wiki/02-Usage#github-workflows).
