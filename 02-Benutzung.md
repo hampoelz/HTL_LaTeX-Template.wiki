@@ -400,7 +400,7 @@ Um die Code-Hervorhebung mit dem minted Paket zu aktivieren, müssen Sie den Abs
 Jetzt können Sie mit der `minted` Umgebung einen Code mit Syntaxhervorhebung hinzufügen:
 
 ```latex
-\begin{minted}[<Syntax>]
+\begin{minted}{<Syntax>}
   ...
 \end{minted}
 ```
@@ -408,7 +408,7 @@ Jetzt können Sie mit der `minted` Umgebung einen Code mit Syntaxhervorhebung hi
 Um beispielsweise Python-Quellcode hervorzuheben, können Sie die Umgebung wie folgt verwenden:
 
 ```latex
-\begin{minted}[python]
+\begin{minted}{python}
   for x in "banana":
     print(x)
 \end{minted}
