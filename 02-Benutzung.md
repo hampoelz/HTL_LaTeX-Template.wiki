@@ -16,6 +16,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Unnumerierte Abschnitte](#unnumerierte-abschnitte)
   * [Abschnitts Titelseite / Großer Abschnitt](#abschnitts-titelseite--großer-abschnitt)
   * [Zentrierter Titel mit Inhaltsverzeichnis](#zentrierter-titel-mit-inhaltsverzeichnis)
+  * [Seitenumbruch im Inhaltsverzeichnis](#seitenumbruch-im-inhaltsverzeichnis)
   * [Hervorheben von Text](#hervorheben-von-text)
   * [Spalten mit benutzerdefinierter Breite ausrichten](#spalten-mit-benutzerdefinierter-breite-ausrichten)
   * [Betitelte Umgebung](#betitelte-umgebung)
@@ -264,6 +265,16 @@ Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beid
 - **Verwendung:** `\maketitletoc`
 
 Dies ist für kleine Inhaltsverzeichnisse praktisch, da es das Aussehen verbessert. Bei Inhaltsverzeichnissen, die größer als eine Seite sind, kann dieser Befehl zu einem unerwünschten Aussehen führen.
+
+## Seitenumbruch im Inhaltsverzeichnis
+
+Fügen Sie dem Inhaltsverzeichnis einen Seitenumbruch hinzu.
+
+- **Standardmäßig aktiviert:** Ja
+- **Erforderliche Pakete:** keine
+- **Verwendung:** `\tocbreak`
+
+Dieser Befehl wird wie ein section oder unnumberedSection-Befehl verwendet, jedoch wird dem Inhaltsverzeichnis anstatt eines neuen Abschnitts ein Seitenumbruch hinzugefügt.
 
 ## Hervorheben von Text
 
