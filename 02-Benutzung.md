@@ -195,7 +195,7 @@ Die Vorlage enthält einige vorkonfigurierte LaTeX-Befehle und -Umgebungen, um g
 Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\htltitle{<Titel>}`
 
 ## HTL-Weiz Kopfzeile
@@ -203,7 +203,7 @@ Fügen Sie den Titel mit dem HTL-Weiz Logo ein.
 Verwenden Sie eine Kopfzeile mit dem Logo der HTL Weiz, einem Titel und etwas Inhalt _(z.B. einer Beschreibung)_.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** `fancyhdr`, `calc`
+- **Verwendete Pakete:** `fancyhdr`, `calc`
 - **Verwendung:** `\usehtlheader{<Titel>}{<Inhalt>}`
 
 ## Benutzerdefinierte Textgröße
@@ -211,7 +211,7 @@ Verwenden Sie eine Kopfzeile mit dem Logo der HTL Weiz, einem Titel und etwas In
 Ändern Sie die Textgröße.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\tsize<Größe>{<Text>}`
 
 Verfügbare Textgrößen: `tiny`, `script`, `footnote`, `small`, `normal`, `large`, `Large`, `LARGE`, `huge`, `Huge`
@@ -234,7 +234,7 @@ Daraus ergeben sich folgende Befehlskombinationen:
 Erstellen Sie einen Abschnitt, der keine Nummerierung aufweist.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\unnumbered<section>{<Titel>}`
 
 Verfügbare Abschnitte: `Part`, `Section`, `Subsection`, `Subsubsection`, `Paragraph`, `Subparagraph`
@@ -253,7 +253,7 @@ Daraus ergeben sich folgende Befehlskombinationen:
 Erstellen Sie einen neuen "großen" Abschnitt, in dem der Titel und die Kapitelnummer eine ganze Seite einnehmen. Optional können Sie den Abschnitt auch direkt beschriften, um später auf ihn zu verweisen.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\bigsection[<Abschnitts Label>]{<Abschnitts Titel>}`
 
 ## Zentrierter Titel mit Inhaltsverzeichnis
@@ -261,7 +261,7 @@ Erstellen Sie einen neuen "großen" Abschnitt, in dem der Titel und die Kapiteln
 Fügen Sie einen Titel, sowie ein Inhaltsverzeichnis ein und zentrieren Sie beides vertikal auf der Seite mit einem leichten Versatz.
 
 - **Standardmäßig aktiviert:** Nein
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\maketitletoc`
 
 Dies ist für kleine Inhaltsverzeichnisse praktisch, da es das Aussehen verbessert. Bei Inhaltsverzeichnissen, die größer als eine Seite sind, kann dieser Befehl zu einem unerwünschten Aussehen führen.
@@ -271,7 +271,7 @@ Dies ist für kleine Inhaltsverzeichnisse praktisch, da es das Aussehen verbesse
 Fügen Sie dem Inhaltsverzeichnis einen Seitenumbruch hinzu.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** keine
+- **Verwendete Pakete:** keine
 - **Verwendung:** `\tocbreak`
 
 Dieser Befehl wird wie ein section oder unnumberedSection-Befehl verwendet, jedoch wird dem Inhaltsverzeichnis anstatt eines neuen Abschnitts ein Seitenumbruch hinzugefügt.
@@ -281,7 +281,7 @@ Dieser Befehl wird wie ein section oder unnumberedSection-Befehl verwendet, jedo
 Hinterlegen Sie Text mit einer gelben Farbe.
 
 - **Standardmäßig aktiviert:** Ja
-- **Benötigte Pakete:** `xcolor`
+- **Verwendete Pakete:** `xcolor`
 - **Verwendung:** `\hl{<Text>}`
 
 ## Spalten mit benutzerdefinierter Breite ausrichten
@@ -289,7 +289,7 @@ Hinterlegen Sie Text mit einer gelben Farbe.
 Fügen Sie rechtsbündige, zentrierte und linksbündige Tabellenspalten mit benutzerdefinierten Breiten hinzu.
 
 - **Standardmäßig aktiviert:** Ja
-- **Erforderliche Pakete:** `array`
+- **Verwendete Pakete:** `array`
 - **Verwendung**:
   ```latex
   \begin{tabular}{ L{<Breite>} C{<Breite>} R{<Breite>} }
@@ -308,7 +308,7 @@ Verfügbare Spaltentypen:
 Rücken Sie den Inhalt der Umgebung um die Länge eines bestimmten Titels ein.
 
 - **Standardmäßig aktiviert:** Nein
-- **Benötigte Pakete:** `enumitem`
+- **Verwendete Pakete:** `enumitem`
 - **Verwendung**:
   ```latex
   \begin{titled}{<Titel>}
@@ -336,7 +336,7 @@ lorem ipsum: Lorem ipsum
 Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwenden können. Wobei `\restspace` durch den verbleibenden vertikalen Platz ersetzt wird, der auf der aktuellen Seite verfügbar ist.
 
 - **Standardmäßig aktiviert:** Nein
-- **Benötigte Pakete:** `tcolorbox`
+- **Verwendete Pakete:** `tcolorbox`
 - **Verwendung**:
   ```latex
   \begin{restofpage}[<Optionen>]
@@ -355,7 +355,7 @@ Erstellen Sie eine neue Box-Umgebung, in der Sie den Befehl `\restspace` verwend
 Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 
 - **Standardmäßig aktiviert:** Nein
-- **Benötigte Pakete:** `tcolorbox`
+- **Verwendete Pakete:** `tcolorbox`
 - **Verwendung:** `\graybox{<Text>}`
 
 # Vorkonfigurierte Skripte/Tasks
