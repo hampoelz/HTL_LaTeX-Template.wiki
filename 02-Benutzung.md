@@ -8,7 +8,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 * [Erstellen des Dokuments](#erstellen-des-dokuments)
 * [Dokumentvorschau](#dokumentvorschau)
 * [Hovering- und Vorschaufunktionen](#hovering--und-vorschaufunktionen)
-* [Archivieren (zip) / Weitergeben des Dokumenten-Quellcodes](#archivieren-zip--weitergeben-des-dokumenten-quellcodes)
+* [Archivieren (zip) / Weitergeben des Dokument-Quellcodes](#archivieren-zip--weitergeben-des-dokument-quellcodes)
 * [Dokumentensprache ändern](#dokumentensprache-ändern)
 * [Vorkonfigurierte Befehle und Umgebungen](#vorkonfigurierte-befehle-und-umgebungen)
   * [Titel mit HTL-Weiz Logo](#titel-mit-htl-weiz-logo)
@@ -150,7 +150,7 @@ Sie können den Mauszeiger über einige LaTeX-Ausdrücke bewegen, um zusätzlich
 
 Weitere Informationen zu Hover- und Vorschaufunktionen finden Sie unter: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
 
-# Archivieren (zip) / Weitergeben des Dokumenten-Quellcodes
+# Archivieren (zip) / Weitergeben des Dokument-Quellcodes
 
 Für eine effektive Zusammenarbeit an einem Dokument wird empfohlen, das Versionskontrollsystem Git zusammen mit Plattformen wie GitHub zu verwenden. Wenn Git/GitHub jedoch keine Option ist, können Sie das Dokument als Archiv/Zip weitergeben.
 
