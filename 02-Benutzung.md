@@ -8,6 +8,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
 * [Erstellen des Dokuments](#erstellen-des-dokuments)
 * [Dokumentvorschau](#dokumentvorschau)
 * [Hovering- und Vorschaufunktionen](#hovering--und-vorschaufunktionen)
+* [Archivieren (zip) / Weitergeben des Dokumenten-Quellcodes](#archivieren-zip--weitergeben-des-dokumenten-quellcodes)
 * [Dokumentensprache ändern](#dokumentensprache-ändern)
 * [Vorkonfigurierte Befehle und Umgebungen](#vorkonfigurierte-befehle-und-umgebungen)
   * [Titel mit HTL-Weiz Logo](#titel-mit-htl-weiz-logo)
@@ -148,6 +149,16 @@ Wenn die Dokumentvorschau nicht aktualisiert wird, obwohl bei der Erstellung des
 Sie können den Mauszeiger über einige LaTeX-Ausdrücke bewegen, um zusätzliche Informationen wie Paketdokumentation oder Zitatdetails anzuzeigen. Gleichungen und Referenzen können ebenfalls direkt in der Vorschau angezeigt werden.
 
 Weitere Informationen zu Hover- und Vorschaufunktionen finden Sie unter: https://github.com/James-Yu/LaTeX-Workshop/wiki/Hover
+
+# Archivieren (zip) / Weitergeben des Dokumenten-Quellcodes
+
+Für eine effektive Zusammenarbeit an einem Dokument wird empfohlen, das Versionskontrollsystem Git zusammen mit Plattformen wie GitHub zu verwenden. Wenn Git/GitHub jedoch keine Option ist, können Sie das Dokument als Archiv/Zip weitergeben.
+
+Führen Sie dazu den Task `archive` aus _(siehe Abschnitt [Vorkonfigurierte Skripte/Tasks](#vorkonfigurierte-skriptetasks))_, um alle erforderlichen Dokumentdateien zu packen. Sie erhalten eine Zip-Archivdatei in Ihrem Hauptverzeichnis mit dem Namen `LaTeXDocument.zip`, welche Sie mit Ihren Mitarbeitern teilen können.
+
+> ℹ️ Information
+>
+> Beachten Sie, dass die in Windows integrierte Zip-Funktion nicht alle erforderlichen Dateien packt, was zu beschädigten Dokumenten führen kann. Daher ist es ratsam, den in dieser Vorlage enthaltenen Archivierungs-Task zu verwenden.
 
 # Dokumentensprache ändern
 
@@ -365,6 +376,7 @@ Es gibt einige vorkonfigurierte Tasks in VS Code. Sie können Tasks über "Gehe 
 Die folgenden VS Code Tasks sind verfügbar:
 
 - `clean`: Entfernen Sie alle temporären Dateien
+- `archive`: Packen Sie alle relevanten Dokumentdateien in eine Zip-Archivdatei
 - `update template`: Ziehen Sie Vorlagenänderungen in Ihr Dokument
 - `check template updates`: Überprüfen Sie, ob die Vorlage neue Änderungen enthält
 - `install requirements`: Installieren und konfigurieren Sie alle erforderliche Software (nur Windows)
