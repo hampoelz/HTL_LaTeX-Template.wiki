@@ -18,7 +18,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Abschnitts Titelseite / Großer Abschnitt](#abschnitts-titelseite--großer-abschnitt)
   * [Zentrierter Titel mit Inhaltsverzeichnis](#zentrierter-titel-mit-inhaltsverzeichnis)
   * [Seitenumbruch im Inhaltsverzeichnis](#seitenumbruch-im-inhaltsverzeichnis)
-  * [Hervorheben von Text](#hervorheben-von-text)
+  * [Unterstreichen, Durchstreichen und Hervorheben von Text](#unterstreichen-durchstreichen-und-hervorheben-von-text)
   * [Spalten mit benutzerdefinierter Breite ausrichten](#spalten-mit-benutzerdefinierter-breite-ausrichten)
   * [Betitelte Umgebung](#betitelte-umgebung)
   * [Box mit verbleibender Seitengröße](#box-mit-verbleibender-seitengröße)
@@ -287,13 +287,16 @@ Fügen Sie dem Inhaltsverzeichnis einen Seitenumbruch hinzu.
 
 Dieser Befehl wird wie ein section oder unnumberedSection-Befehl verwendet, jedoch wird dem Inhaltsverzeichnis anstatt eines neuen Abschnitts ein Seitenumbruch hinzugefügt.
 
-## Hervorheben von Text
+## Unterstreichen, Durchstreichen und Hervorheben von Text
 
-Hinterlegen Sie Text mit einer gelben Farbe.
+Unterstreichen Sie Text, Durchstreichen Sie Text oder Hinterlegen Sie Text mit einer gelben Farbe.
 
 - **Standardmäßig aktiviert:** Ja
-- **Verwendete Pakete:** `xcolor`
-- **Verwendung:** `\hl{<Text>}`
+- **Verwendete Pakete:** `luacolor`, `lua-ul`
+- **Verwendung:**
+  - **Unterstreichen**: `\ul{<Text>}`
+  - **Durchstreichen**: `\st{<Text>}`
+  - **Hervorheben**: `\hl{<Text>}`
 
 ## Spalten mit benutzerdefinierter Breite ausrichten
 
