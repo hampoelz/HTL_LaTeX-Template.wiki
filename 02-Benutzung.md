@@ -23,6 +23,7 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/LaTeX-Templ
   * [Betitelte Umgebung](#betitelte-umgebung)
   * [Box mit verbleibender Seitengröße](#box-mit-verbleibender-seitengröße)
   * [Graue Box](#graue-box)
+  * [Meldungs-Boxen (Hinweis, Wichtig und Warnung)](#meldungs-boxen-hinweis-wichtig-und-warnung)
 * [Vorkonfigurierte Skripte/Tasks](#vorkonfigurierte-skriptetasks)
 * [Empfohlene und vorkonfigurierte Pakete](#empfohlene-und-vorkonfigurierte-pakete)
   * [Literaturverwaltung](#literaturverwaltung) _(bibtex)_
@@ -371,6 +372,77 @@ Erstellen Sie eine einfache graue Box mit Text für ein paar Anmerkungen.
 - **Standardmäßig aktiviert:** Nein
 - **Verwendete Pakete:** `tcolorbox`
 - **Verwendung:** `\graybox{<Text>}`
+
+## Meldungs-Boxen (Hinweis, Wichtig und Warnung)
+
+Erstellen Sie eine einfache, auffällige Box mit Text für Hinweise, Warnungen oder wichtige Mitteilungen.
+
+- **Standardmäßig aktiviert** Ja
+- **Verwendete Pakete:** `tcolorbox`, `fontawesome`
+- **Verwendung**:
+  ```latex
+  \begin{<Meldungs-Box>}[<Benutzerdefinierter Titel>]
+    <Text>
+  \end{<Meldungs-Box>}
+  ```
+- **Beispiel**:
+  ```latex
+  \begin{note}
+    Highlights information that users should take into account, even when skimming.
+  \end{note}
+  ```
+
+Verfügbare Meldungs-Boxen: `note`, `important`, `warning`:
+
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/4ae6d929-ad88-436d-8f34-381ff2ade0ce)
+
+Benutzerdefinierte Meldungs-Boxen können ebenfalls leicht erstellt werden. Zu diesem Zweck sind die Umgebungen `alertbox` und `alerticonbox` verfügbar:
+
+### `alertbox` Umgebung
+
+Erstellen Sie eine einfache, auffällige Box mit einem Titel und Text für Mitteilungen.
+
+- **Standardmäßig aktiviert:** Ja
+- **Verwendete Pakete:** `tcolorbox`, `fontawesome`
+- **Verwendung**:
+  ```latex
+  \begin{alertbox}{<Farbe>}{<Titel>}
+    <Text>
+  \end{alertbox}
+  ```
+- **Beispiel**:
+  ```latex
+  \begin{alertbox}{teal}{Custom Alert Box}
+    ...
+  \end{alertbox}
+  ```
+
+Ausgabe des Beispiels:
+
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/ac2d73bc-2a5c-4c39-aa55-4de26765567a)
+
+### `alerticonbox` Umgebung
+
+Erstellen Sie eine einfache, auffällige Box mit einem Symbol, einem Titel und einem Text für Mitteilungen.
+
+- **Standardmäßig aktiviert:** Ja
+- **Verwendete Pakete:** `tcolorbox`, `fontawesome`
+- **Verwendung**:
+  ```latex
+  \begin{alerticonbox}{<Farbe>}{<Font-Awesome Symbol>}{<Titel>}
+    <Text>
+  \end{alerticonbox}
+  ```
+- **Beispiel**:
+  ```latex
+  \begin{alerticonbox}{teal}{\faCheck}{Custom Alert Box}
+    With an Icon
+  \end{alerticonbox}
+  ```
+
+Ausgabe des Beispiels:
+
+![image](https://github.com/hampoelz/LaTeX-Template/assets/28979769/256842d5-c856-473b-99d8-c185a3fd2e85)
 
 # Vorkonfigurierte Skripte/Tasks
 
